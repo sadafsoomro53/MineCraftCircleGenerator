@@ -1,0 +1,23 @@
+# Minecraft Circle Generator
+
+> Free browser tools and guides for building circles, ovals, arches, hexagons, spheres and domes in Minecraft block by block. Every block count is computed with one rule: a block is placed when its center lies inside the true shape. Thin rings keep blocks with an empty side neighbor, thick rings also keep blocks with an empty corner neighbor. Unofficial; not affiliated with Mojang or Microsoft.
+
+Key facts: a 21 block circle takes 56 blocks as a thin ring, 80 as a thick ring and 349 filled. WorldEdit radius r gives a diameter of 2r + 1. A shulker box holds 1,728 blocks.
+
+## Tools
+
+- [Minecraft Circle Generator: Exact Block Circles](/): Minecraft circle generator with thin and thick and filled rings. Full 5 to 64 block chart with stacks of 64. Row lists and WorldEdit tips.
+- [Circle Generator: Draw Perfect Circles on a Grid](/blog/circle-generator.html): Circle generator and circle maker for grids and blocks and pixels. Pick a width and get exact cells per row plus circle formulas and templates.
+- [Minecraft Circle Calculator: Radius and Block Counts](/blog/minecraft-circle-calculator.html): Minecraft circle calculator for radius and diameter and blocks. Exact thin and thick and filled counts plus stacks and layers and WorldEdit radius.
+- [Minecraft Oval Generator: Ellipse Block Patterns](/blog/minecraft-oval-generator.html): Minecraft oval generator and ellipse generator. Set width and height and get exact oval block counts and row lists plus build tips and schematics.
+- [Minecraft Shape Generator: Half Circles and More](/blog/minecraft-shape-generator.html): Minecraft shape generator for half circles and quarter circles and rings and hexagons and spheres. Exact block counts and grids plus WorldEdit commands.
+- [Minecraft Arch Generator: Round and Pointed Arches](/blog/minecraft-arch-generator.html): Minecraft arch generator and curve generator. Round and flat and pointed arches with exact blocks per layer and row lists plus curve charts for roads.
+- [Printable Minecraft Circle Chart (PDF Ready)](/blog/printable-circle-chart.html): Printable Minecraft circle chart. Pick the sizes and the style, then print every circle on paper or save the sheet as a PDF.
+
+## Guides
+
+- [Minecraft Circle Chart: Every Size From 5 to 64](/blog/minecraft-circle-chart.html): Minecraft circle chart for every diameter from 5 to 64. Quarter step patterns and thin and thick and filled counts plus printable templates.
+- [Pixel Circle Chart: Pixel Art Circles From 3 to 64](/blog/pixel-circle-chart.html): Pixel circle chart for pixel art and sprites and blocks. Exact pixel counts for thin and thick and filled circles plus row maps and clean sizes.
+- [How to Make a Circle in Minecraft: Full Circle Guide](/blog/how-to-make-a-circle-in-minecraft.html): How to make a circle in Minecraft by hand or with /fill or WorldEdit or Litematica. Exact block counts and a worked 21 block example step by step.
+- [Minecraft Circle Dimensions: Every Size From 3 to 256](/blog/minecraft-circle-sizes.html): Minecraft circle dimensions and sizes from 3 to 256 blocks. Exact counts for 9x9 and 16x16 and 20x20 and 100x100 circles plus stacks and shulker boxes.
+- [Minecraft Circle Building Guides](/blog/index.html): Guides and tips for building circles, domes, towers and round builds in Minecraft.

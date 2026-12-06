@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minecraft Arch Generator: Round and Pointed Arches</title>
+  <meta name="description" content="Minecraft arch generator and curve generator. Round and flat and pointed arches with exact blocks per layer and row lists plus curve charts for roads.">
+  <link rel="stylesheet" href="../css/style.css">
+  <!-- SEO:START -->
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:site_name" content="Minecraft Circle Generator">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Minecraft Arch Generator: Round and Pointed Arches">
+  <meta property="og:description" content="Minecraft arch generator and curve generator. Round and flat and pointed arches with exact blocks per layer and row lists plus curve charts for roads.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Minecraft Arch Generator: Round and Pointed Arches">
+  <meta name="twitter:description" content="Minecraft arch generator and curve generator. Round and flat and pointed arches with exact blocks per layer and row lists plus curve charts for roads.">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "name": "Minecraft Arch Generator",
+   "description": "Minecraft arch generator and curve generator. Round and flat and pointed arches with exact blocks per layer and row lists plus curve charts for roads.",
+   "applicationCategory": "DesignApplication",
+   "operatingSystem": "Any (runs in the browser)",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "featureList": [
+    "Exact block grid",
+    "Thin, thick, filled and custom wall styles",
+    "WorldEdit radius input",
+    "Row list with column numbers",
+    "Stacks of 64 and shulker box counts",
+    "World coordinates of the edges",
+    "/fill commands and .mcfunction",
+    ".litematic, .schem, .nbt and .mcstructure export",
+    "PNG and print"
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Minecraft Arch Generator: Arches and Arcs and Curves Block by Block",
+   "description": "Minecraft arch generator and curve generator. Round and flat and pointed arches with exact blocks per layer and row lists plus curve charts for roads.",
+   "dateModified": "2026-12-06",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Minecraft Circle Generator"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do you make an arch in Minecraft?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pick a width. Build the top run first. Step down each side with the course list. Then add legs down to the ground."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How tall should an arch be in Minecraft?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A round arch rises half its width. An 11 wide arch rises 6 rows. Flat arches are lower and pointed arches are taller."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the best arch size for a door?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "An outer width of 5 gives a 3 wide opening. Use 7 for a grand 5 wide entrance."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do you make a curve in Minecraft?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use the curve chart. Follow the blocks per row from the start of the curve. A radius 10 turn uses 15 blocks."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many blocks is a 21 block arch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "29 blocks per layer with a 1 block thickness. 56 with a 2 block thickness."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do you make a gothic arch in Minecraft?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use two arcs with a radius equal to the width and centered on opposite sides. The 11 wide example above uses 19 blocks."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I use stairs in an arch?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Upside down stairs smooth each step."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the arch generator work on Bedrock?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The block pattern is the same in Bedrock and Java."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Minecraft Arch Generator: Arches and Arcs and Curves Block by Block"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+  <!-- SEO:END -->
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="../index.html"><span class="logo-block"></span>Circle Generator</a>
+    <nav>
+      <details class="nav-tools" data-current>
+        <summary>Tools</summary>
+        <ul>
+          <li><a href="../index.html">Minecraft Circle Generator</a></li>
+          <li><a href="minecraft-oval-generator.html">Oval Generator</a></li>
+          <li><a href="minecraft-shape-generator.html">Shape Generator</a></li>
+          <li><a href="minecraft-arch-generator.html" aria-current="page">Arch Generator</a></li>
+          <li><a href="minecraft-circle-calculator.html">Circle Calculator</a></li>
+          <li><a href="minecraft-circle-chart.html">Circle Chart</a></li>
+          <li><a href="printable-circle-chart.html">Printable Chart</a></li>
+        </ul>
+      </details>
+      <a href="index.html">Guides</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="prose">
+      <p><a href="index.html">← All guides</a></p>
+      <h1>Minecraft Arch Generator: Arches and Arcs and Curves Block by Block</h1>
+      <p class="byline">Last updated <time datetime="2026-12-06">December 6, 2026</time>. Every block count on this page is computed, not estimated.</p>
+
+<p>An arch turns a plain wall into architecture. Doorways and bridges and windows and cathedral naves all depend on a clean curve. This Minecraft arch generator gives you round and flat and pointed arches at any width and wall thickness. You get the block pattern course by course and the blocks per layer. Further down there is a curve chart for roads and walls that bend. Every count comes from code so the two sides of your arch always match.</p>
+    </article>
+    <!-- TOOL:START -->
+    <div class="tool-app" data-shape="arch">
+    <section class="tool">
+      <form class="controls" onsubmit="return false">
+        <div class="field">
+          <label for="shape">Shape</label>
+          <select id="shape">
+            <option value="circle">Circle</option>
+            <option value="ring">Ring with thick wall</option>
+            <option value="oval">Oval / ellipse</option>
+            <option value="half">Half circle</option>
+            <option value="quarter">Quarter circle / curve</option>
+            <option value="arch">Arch</option>
+            <option value="hexagon">Hexagon</option>
+            <option value="star">Star / pentagram</option>
+            <option value="sphere">Sphere</option>
+            <option value="dome">Dome</option>
+          </select>
+        </div>
+
+        <fieldset class="field" id="archTypeField" hidden>
+          <legend>Arch type</legend>
+          <div class="seg seg-3">
+            <label><input type="radio" name="archType" value="round" checked><span>Round</span></label>
+            <label><input type="radio" name="archType" value="flat"><span>Flat</span></label>
+            <label><input type="radio" name="archType" value="pointed"><span>Pointed</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field" id="hexField" hidden>
+          <label for="hexAxis">Hexagon points</label>
+          <select id="hexAxis">
+            <option value="ew">East and west (flat north and south)</option>
+            <option value="ns">North and south (flat east and west)</option>
+          </select>
+        </div>
+
+        <div class="field" id="starField" hidden>
+          <label for="points">Star points</label>
+          <input type="number" id="points" min="3" max="12" value="5">
+        </div>
+
+        <fieldset class="field" id="unitField">
+          <legend>Enter size as</legend>
+          <div class="seg seg-2">
+            <label><input type="radio" name="unit" value="diameter" checked><span>Diameter</span></label>
+            <label><input type="radio" name="unit" value="radius"><span>WorldEdit radius</span></label>
+          </div>
+        </fieldset>
+
+        <div class="size-row">
+          <div class="field">
+            <label for="width" id="widthLabel">Width</label>
+            <input type="number" id="width" min="1" max="256" value="21">
+          </div>
+          <div class="field" id="heightField">
+            <label for="height" id="heightLabel">Height</label>
+            <input type="number" id="height" min="1" max="256" value="21">
+          </div>
+        </div>
+        <p class="size-note" id="sizeNote"></p>
+        <label class="check" id="lockField"><input type="checkbox" id="lock" checked> Keep it round (width = height)</label>
+
+        <fieldset class="field">
+          <legend>Style</legend>
+          <div class="seg">
+            <label><input type="radio" name="style" value="thin" checked><span>Thin</span></label>
+            <label><input type="radio" name="style" value="thick"><span>Thick</span></label>
+            <label><input type="radio" name="style" value="filled"><span>Filled</span></label>
+            <label><input type="radio" name="style" value="custom"><span>Wall</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field" id="thicknessField" hidden>
+          <label for="thickness">Wall thickness: <output id="thicknessOut">2</output> blocks</label>
+          <input type="range" id="thickness" min="1" max="20" value="2">
+        </div>
+
+        <div class="field" id="layersField">
+          <label for="layers" id="layersLabel">Layers (blocks tall)</label>
+          <input type="number" id="layers" min="1" max="384" value="1">
+        </div>
+        <label class="check" id="uprightField"><input type="checkbox" id="upright"> Stand it upright (wall, window, tunnel)</label>
+
+        <div class="field" id="sliceField" hidden>
+          <label for="slice">Showing layer <output id="sliceOut">1</output> of <output id="sliceMax">1</output> (from the bottom)</label>
+          <input type="range" id="slice" min="1" max="1" value="1">
+        </div>
+
+        <div class="field">
+          <label for="zoom">Zoom</label>
+          <input type="range" id="zoom" min="2" max="40" value="20">
+        </div>
+
+        <div class="buttons">
+          <button type="button" id="clearMarks">Clear marks</button>
+          <button type="button" id="download">Save PNG</button>
+        </div>
+
+        <dl class="stats">
+          <div><dt id="perLayerLabel">Per layer</dt><dd id="statLayer">0</dd></div>
+          <div><dt>Total blocks</dt><dd id="statBlocks">0</dd></div>
+          <div><dt>Placed</dt><dd id="statPlaced">0</dd></div>
+          <div><dt>Stacks of 64</dt><dd id="statStacks">0</dd></div>
+          <div><dt>Shulker boxes</dt><dd id="statShulkers">0</dd></div>
+          <div><dt>WorldEdit radius</dt><dd id="statRadius">–</dd></div>
+        </dl>
+        <p class="hover-info" id="hoverInfo" aria-live="polite">Hover a block to see its position. Click it to mark it placed.</p>
+      </form>
+
+      <div class="canvas-wrap">
+        <canvas id="grid" aria-label="Block layout of the shape"></canvas>
+      </div>
+    </section>
+
+    <section class="tool-panels">
+      <div class="panel">
+        <div class="panel-head">
+          <h2 id="rowListTitle">Row list</h2>
+          <button type="button" class="small" id="copyRows">Copy</button>
+        </div>
+        <p class="panel-note" id="quarterSteps"></p>
+        <div class="row-list"><table id="rowList"><thead><tr><th id="rowHead">Row</th><th>Blocks</th><th>Columns counted from the west edge</th></tr></thead><tbody></tbody></table></div>
+      </div>
+
+      <div class="panel">
+        <h2>World coordinates</h2>
+        <p class="panel-note" id="coordHelp">Press F3 (Java) or turn on Show Coordinates (Bedrock). Stand on the block you want as the center and type its coordinates.</p>
+        <div class="coord-inputs">
+          <label>X <input type="number" id="cx" value="0"></label>
+          <label>Y <input type="number" id="cy" value="64"></label>
+          <label>Z <input type="number" id="cz" value="0"></label>
+        </div>
+        <dl class="coords" id="coordsOut"></dl>
+      </div>
+
+      <div class="panel">
+        <h2>Commands and files</h2>
+        <div class="field">
+          <label for="blockId">Block</label>
+          <input type="text" id="blockId" value="minecraft:stone" spellcheck="false">
+        </div>
+        <label class="check"><input type="checkbox" id="absCoords"> Use the world coordinates above</label>
+        <p class="panel-note" id="cmdHelp"></p>
+        <textarea id="commands" readonly rows="7" spellcheck="false"></textarea>
+        <div class="buttons buttons-wrap">
+          <button type="button" class="small" id="copyCmds">Copy commands</button>
+          <button type="button" class="small" id="dlFunction">.mcfunction</button>
+        </div>
+        <p class="panel-note">Schematic files (Java: Litematica, WorldEdit, structure block · Bedrock: structure block):</p>
+        <div class="buttons buttons-wrap">
+          <button type="button" class="small green" data-file="litematic">.litematic</button>
+          <button type="button" class="small green" data-file="schem">.schem</button>
+          <button type="button" class="small green" data-file="nbt">.nbt</button>
+          <button type="button" class="small green" data-file="mcstructure">.mcstructure</button>
+        </div>
+        <p class="panel-note">Images:</p>
+        <div class="buttons buttons-wrap">
+          <button type="button" class="small" id="pngNative">PNG 1 pixel per block</button>
+          <button type="button" class="small" id="printBtn">Print / PDF</button>
+        </div>
+        <p class="panel-note status" id="fileStatus" aria-live="polite"></p>
+      </div>
+    </section>
+  </div>
+    <!-- TOOL:END -->
+    <article class="prose">
+
+<figure class="blockart" data-scene="arch-1"><div class="blockart-stage"><img src="../images/arch-1.webp" alt="Minecraft arch generator example of a stone bridge with round arches" width="1200" height="600" loading="lazy" decoding="async"></div><figcaption>Minecraft arch generator example of a stone bridge with round arches</figcaption></figure>
+
+<h2>How to Use the Arch Generator</h2>
+<ol>
+<li><strong>Enter the outer width.</strong> This is the full width of the arch including its sides.</li>
+<li><strong>Pick the arch type.</strong> Round or flat or pointed.</li>
+<li><strong>Set the thickness.</strong> 1 block for windows. 2 or more for bridges.</li>
+<li><strong>Set the depth.</strong> How many layers the arch goes back into the wall. The total multiplies for you.</li>
+<li><strong>Read the course list</strong> from the top down and build.</li>
+</ol>
+<h2>Arch Types Compared</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Arch type</th>
+<th>Shape</th>
+<th>Rise compared to width</th>
+<th>Best for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Round (semicircle)</td>
+<td>Half of a circle</td>
+<td>Rise is half the width</td>
+<td>Roman bridges and doorways and aqueducts</td>
+</tr>
+<tr>
+<td>Flat (segmental)</td>
+<td>Top half of a wide oval</td>
+<td>Lower than half the width</td>
+<td>Wide openings and low bridges and shop fronts</td>
+</tr>
+<tr>
+<td>Pointed (gothic)</td>
+<td>Two arcs meeting at a point</td>
+<td>Taller than half the width</td>
+<td>Churches and castles and fantasy builds</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Round Arch: Worked Example</h2>
+<p>A round arch is the top half of a circle. Its rise is half its width. Here is an 11 block wide round arch with a 1 block thickness.</p>
+<figure class="blockart blockart-grid" data-grid="···#####···|··#·····#··|·#·······#·|#·········#|#·········#|#·········#" data-upright="1"><div class="blockart-stage"></div><figcaption>11 × 6 grid, 15 blocks, upright, seen from the front. <details><summary>Text version</summary><pre>···#####···
+··#·····#··
+·#·······#·
+#·········#
+#·········#
+#·········#</pre></details></figcaption></figure>
+
+<p>Course list from the top. Columns count from the west edge.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Course (from the top)</th>
+<th>Blocks</th>
+<th>Columns counted from the west edge</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>5</td>
+<td>4 to 8</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2</td>
+<td>3 and 9</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2</td>
+<td>2 and 10</td>
+</tr>
+<tr>
+<td>4</td>
+<td>2</td>
+<td>1 and 11</td>
+</tr>
+<tr>
+<td>5</td>
+<td>2</td>
+<td>1 and 11</td>
+</tr>
+<tr>
+<td>6</td>
+<td>2</td>
+<td>1 and 11</td>
+</tr>
+</tbody>
+</table></div>
+<p>It uses 15 blocks per layer. The opening at the base is 9 blocks wide. Under the arch place your pillars or legs down to the ground.</p>
+<h3>Thick round arch</h3>
+<p>Bridges need a heavier curve. Here is a 15 block wide arch with a 2 block thickness. It uses 40 blocks per layer.</p>
+<figure class="blockart blockart-grid" data-grid="·····#####·····|···#########···|··###·····###··|·##·········##·|·##·········##·|##···········##|##···········##|##···········##" data-upright="1"><div class="blockart-stage"></div><figcaption>15 × 8 grid, 40 blocks, upright, seen from the front. <details><summary>Text version</summary><pre>·····#####·····
+···#########···
+··###·····###··
+·##·········##·
+·##·········##·
+##···········##
+##···········##
+##···········##</pre></details></figcaption></figure>
+
+<h2>Round Arch Sizes</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Outer width</th>
+<th>Thickness</th>
+<th>Opening at the base</th>
+<th>Rise (rows of curve)</th>
+<th>Blocks per layer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5</td>
+<td>1</td>
+<td>3</td>
+<td>3</td>
+<td>7</td>
+</tr>
+<tr>
+<td>5</td>
+<td>2</td>
+<td>1</td>
+<td>3</td>
+<td>12</td>
+</tr>
+<tr>
+<td>7</td>
+<td>1</td>
+<td>5</td>
+<td>4</td>
+<td>9</td>
+</tr>
+<tr>
+<td>7</td>
+<td>2</td>
+<td>3</td>
+<td>4</td>
+<td>16</td>
+</tr>
+<tr>
+<td>9</td>
+<td>1</td>
+<td>7</td>
+<td>5</td>
+<td>13</td>
+</tr>
+<tr>
+<td>9</td>
+<td>2</td>
+<td>5</td>
+<td>5</td>
+<td>26</td>
+</tr>
+<tr>
+<td>11</td>
+<td>1</td>
+<td>9</td>
+<td>6</td>
+<td>15</td>
+</tr>
+<tr>
+<td>11</td>
+<td>2</td>
+<td>7</td>
+<td>6</td>
+<td>28</td>
+</tr>
+<tr>
+<td>13</td>
+<td>1</td>
+<td>11</td>
+<td>7</td>
+<td>19</td>
+</tr>
+<tr>
+<td>13</td>
+<td>2</td>
+<td>9</td>
+<td>7</td>
+<td>36</td>
+</tr>
+<tr>
+<td>15</td>
+<td>1</td>
+<td>13</td>
+<td>8</td>
+<td>21</td>
+</tr>
+<tr>
+<td>15</td>
+<td>2</td>
+<td>11</td>
+<td>8</td>
+<td>40</td>
+</tr>
+<tr>
+<td>17</td>
+<td>1</td>
+<td>15</td>
+<td>9</td>
+<td>25</td>
+</tr>
+<tr>
+<td>17</td>
+<td>2</td>
+<td>13</td>
+<td>9</td>
+<td>46</td>
+</tr>
+<tr>
+<td>21</td>
+<td>1</td>
+<td>19</td>
+<td>11</td>
+<td>29</td>
+</tr>
+<tr>
+<td>21</td>
+<td>2</td>
+<td>17</td>
+<td>11</td>
+<td>56</td>
+</tr>
+<tr>
+<td>25</td>
+<td>1</td>
+<td>23</td>
+<td>13</td>
+<td>35</td>
+</tr>
+<tr>
+<td>25</td>
+<td>2</td>
+<td>21</td>
+<td>13</td>
+<td>68</td>
+</tr>
+<tr>
+<td>31</td>
+<td>1</td>
+<td>29</td>
+<td>16</td>
+<td>43</td>
+</tr>
+<tr>
+<td>31</td>
+<td>2</td>
+<td>27</td>
+<td>16</td>
+<td>84</td>
+</tr>
+<tr>
+<td>41</td>
+<td>1</td>
+<td>39</td>
+<td>21</td>
+<td>57</td>
+</tr>
+<tr>
+<td>41</td>
+<td>2</td>
+<td>37</td>
+<td>21</td>
+<td>112</td>
+</tr>
+</tbody>
+</table></div>
+<p>The opening is the gap between the legs at the base. For a door 3 blocks wide use an outer width of 5 with a 1 block arch.</p>
+<h2>Flat (Segmental) Arch</h2>
+<p>A flat arch spans a wide gap without rising high. It is the top half of a wide oval. Here is a 21 block wide arch that rises 6 rows.</p>
+<figure class="blockart blockart-grid" data-grid="······#########······|···###·········###···|··#···············#··|·#·················#·|#···················#|#···················#" data-upright="1"><div class="blockart-stage"></div><figcaption>21 × 6 grid, 23 blocks, upright, seen from the front. <details><summary>Text version</summary><pre>······#########······
+···###·········###···
+··#···············#··
+·#·················#·
+#···················#
+#···················#</pre></details></figcaption></figure>
+
+<p>It uses 23 blocks per layer including the two side blocks on the bottom course. Make other flat arches with the <a href="minecraft-oval-generator.html">oval generator</a>. Use the full width as the oval width and twice the rise minus one as the oval height. Then build only the top half.</p>
+<h2>Pointed (Gothic) Arch</h2>
+<p>A pointed arch is made of two arcs. Each arc has a radius equal to the full width of the arch and is centered on the opposite side. Here is an 11 block wide pointed arch.</p>
+<figure class="blockart blockart-grid" data-grid="·····#·····|····#·#····|···#···#···|··#·····#··|·#·······#·|·#·······#·|·#·······#·|#·········#|#·········#|#·········#" data-upright="1"><div class="blockart-stage"></div><figcaption>11 × 10 grid, 19 blocks, upright, seen from the front. <details><summary>Text version</summary><pre>·····#·····
+····#·#····
+···#···#···
+··#·····#··
+·#·······#·
+·#·······#·
+·#·······#·
+#·········#
+#·········#
+#·········#</pre></details></figcaption></figure>
+
+<p>It is 10 rows tall and uses 19 blocks per layer. The single block at the top is the point. For a church window repeat it 1 or 2 blocks deep. For a nave repeat it along the whole hall.</p>
+<figure class="blockart" data-scene="arch-2"><div class="blockart-stage"><img src="../images/arch-2.webp" alt="Round flat and pointed Minecraft arches compared" width="1200" height="462" loading="lazy" decoding="async"></div><figcaption>Round flat and pointed Minecraft arches compared</figcaption></figure>
+
+<h2>Minecraft Curve Generator for Roads and Walls</h2>
+<p>Not every curve is an arch. Roads and rivers and walls often need to turn 90 degrees. A 90 degree turn is one quarter of a circle. This curve chart lists the blocks in each row from the start of the curve to the end. The first number includes the last block of the straight part.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Curve radius</th>
+<th>Turn width (diameter)</th>
+<th>Blocks per row from the start of the curve to the end</th>
+<th>Blocks in the 90 degree curve</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3</td>
+<td>7</td>
+<td>2 · 1 · 1 · 1</td>
+<td>5</td>
+</tr>
+<tr>
+<td>4</td>
+<td>9</td>
+<td>3 · 1 · 1 · 1 · 1</td>
+<td>7</td>
+</tr>
+<tr>
+<td>5</td>
+<td>11</td>
+<td>3 · 1 · 1 · 1 · 1 · 1</td>
+<td>8</td>
+</tr>
+<tr>
+<td>6</td>
+<td>13</td>
+<td>3 · 2 · 1 · 1 · 1 · 1 · 1</td>
+<td>10</td>
+</tr>
+<tr>
+<td>8</td>
+<td>17</td>
+<td>3 · 2 · 2 · 1 · 1 · 1 · 1 · 1 · 1</td>
+<td>13</td>
+</tr>
+<tr>
+<td>10</td>
+<td>21</td>
+<td>4 · 2 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1</td>
+<td>15</td>
+</tr>
+<tr>
+<td>12</td>
+<td>25</td>
+<td>4 · 2 · 2 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1</td>
+<td>18</td>
+</tr>
+<tr>
+<td>15</td>
+<td>31</td>
+<td>4 · 3 · 2 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1</td>
+<td>22</td>
+</tr>
+<tr>
+<td>20</td>
+<td>41</td>
+<td>5 · 3 · 2 · 2 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1</td>
+<td>29</td>
+</tr>
+</tbody>
+</table></div>
+<p>For a road wider than one block build the inner and the outer edge as two curves with different radii and fill between them. For a smooth S bend join two curves facing opposite ways.</p>
+<h2>Tips for Better Arches</h2>
+<ul>
+<li><strong>Smooth the steps with stairs and slabs.</strong> Upside down stairs fill the corners of each step. This makes the curve read as smooth from the ground.</li>
+<li><strong>Add a keystone.</strong> Use a different block at the top center of an odd width round arch.</li>
+<li><strong>Give it legs.</strong> An arch looks weak if it floats. Run pillars down to the ground or into the water.</li>
+<li><strong>Use an odd width</strong> so there is one center block for the keystone or the point.</li>
+<li><strong>Repeat it.</strong> A row of the same arch makes an aqueduct or a cloister.</li>
+<li><strong>Mix depths.</strong> Make the front layer of the arch a different block from the layers behind it for a framed look.</li>
+</ul>
+<h2>Arches With Schematics and Commands</h2>
+<ul>
+<li><strong>Litematica:</strong> load the .litematic file from .minecraft/schematics with M then Load Schematics.</li>
+<li><strong>WorldEdit:</strong> //schem load then //paste. Rotate with //rotate 90 before pasting if needed.</li>
+<li><strong>Bedrock:</strong> use a structure file in the .mcstructure format with a structure block.</li>
+</ul>
+<h2>How the Math Works</h2>
+<p>Round arches are cut from the circle method. A block is part of the curve when its center lies inside the true circle and it has an empty neighbor. Thicker arches subtract a smaller circle. Flat arches use the same rule on an ellipse. Pointed arches keep blocks whose centers lie inside both arcs. Each arc has a radius equal to the width and is centered at the opposite base corner. All counts are computed so both halves mirror exactly.</p>
+<h2>Related Tools</h2>
+<ul>
+<li><a href="../index.html">Minecraft circle generator</a></li>
+<li><a href="minecraft-shape-generator.html">Shape generator</a> for half circles and domes</li>
+<li><a href="minecraft-oval-generator.html">Oval generator</a></li>
+<li><a href="minecraft-circle-chart.html">Minecraft circle chart</a></li>
+<li><a href="minecraft-circle-calculator.html">Circle calculator</a></li>
+<li><a href="minecraft-circle-sizes.html">Circle sizes</a></li>
+<li><a href="how-to-make-a-circle-in-minecraft.html">How to make a circle in Minecraft</a></li>
+<li><a href="pixel-circle-chart.html">Pixel circle chart</a></li>
+<li><a href="circle-generator.html">Circle generator for any grid</a></li>
+</ul>
+<h2>Frequently Asked Questions</h2>
+<h3>How do you make an arch in Minecraft?</h3>
+<p>Pick a width. Build the top run first. Step down each side with the course list. Then add legs down to the ground.</p>
+<h3>How tall should an arch be in Minecraft?</h3>
+<p>A round arch rises half its width. An 11 wide arch rises 6 rows. Flat arches are lower and pointed arches are taller.</p>
+<h3>What is the best arch size for a door?</h3>
+<p>An outer width of 5 gives a 3 wide opening. Use 7 for a grand 5 wide entrance.</p>
+<h3>How do you make a curve in Minecraft?</h3>
+<p>Use the curve chart. Follow the blocks per row from the start of the curve. A radius 10 turn uses 15 blocks.</p>
+<h3>How many blocks is a 21 block arch?</h3>
+<p>29 blocks per layer with a 1 block thickness. 56 with a 2 block thickness.</p>
+<h3>How do you make a gothic arch in Minecraft?</h3>
+<p>Use two arcs with a radius equal to the width and centered on opposite sides. The 11 wide example above uses 19 blocks.</p>
+<h3>Can I use stairs in an arch?</h3>
+<p>Yes. Upside down stairs smooth each step.</p>
+<h3>Does the arch generator work on Bedrock?</h3>
+<p>Yes. The block pattern is the same in Bedrock and Java.</p>
+      <p><a href="../index.html">Open the circle generator →</a></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
+  </footer>
+
+  <script src="../js/shapes.js"></script>
+  <script src="../js/export.js"></script>
+  <script src="../js/generator.js"></script>
+  <script src="../js/blockart.js"></script>
+  <script src="../js/nav.js"></script>
+  <script src="../js/cursor.js"></script>
+</body>
+</html>

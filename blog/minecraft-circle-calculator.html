@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minecraft Circle Calculator: Radius and Block Counts</title>
+  <meta name="description" content="Minecraft circle calculator for radius and diameter and blocks. Exact thin and thick and filled counts plus stacks and layers and WorldEdit radius.">
+  <link rel="stylesheet" href="../css/style.css">
+  <!-- SEO:START -->
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:site_name" content="Minecraft Circle Generator">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Minecraft Circle Calculator: Radius and Block Counts">
+  <meta property="og:description" content="Minecraft circle calculator for radius and diameter and blocks. Exact thin and thick and filled counts plus stacks and layers and WorldEdit radius.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Minecraft Circle Calculator: Radius and Block Counts">
+  <meta name="twitter:description" content="Minecraft circle calculator for radius and diameter and blocks. Exact thin and thick and filled counts plus stacks and layers and WorldEdit radius.">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "name": "Minecraft Circle Calculator",
+   "description": "Minecraft circle calculator for radius and diameter and blocks. Exact thin and thick and filled counts plus stacks and layers and WorldEdit radius.",
+   "applicationCategory": "DesignApplication",
+   "operatingSystem": "Any (runs in the browser)",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "featureList": [
+    "Exact block grid",
+    "Thin, thick, filled and custom wall styles",
+    "WorldEdit radius input",
+    "Row list with column numbers",
+    "Stacks of 64 and shulker box counts",
+    "World coordinates of the edges",
+    "/fill commands and .mcfunction",
+    ".litematic, .schem, .nbt and .mcstructure export",
+    "PNG and print"
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Minecraft Circle Calculator: Radius and Diameter and Block Count",
+   "description": "Minecraft circle calculator for radius and diameter and blocks. Exact thin and thick and filled counts plus stacks and layers and WorldEdit radius.",
+   "dateModified": "2026-12-06",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Minecraft Circle Generator"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How many blocks are in a Minecraft circle?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the size and style. A 21 block circle takes 56 blocks as a thin ring and 80 as a thick ring and 349 when filled."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the formula for a circle in Minecraft?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no exact formula for blocks. Estimate with 2.8 × diameter for a thin ring and 0.785 × diameter² for a filled disc. Use the calculator for exact counts."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I convert radius to diameter in Minecraft?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "For WorldEdit multiply the radius by 2 and add 1. A radius of 15 is 31 blocks across."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How big is a radius 30 circle in Minecraft?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "61 blocks across. 172 blocks for a thin ring and 2933 for a filled disc."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many stacks do I need for a filled circle?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Divide the filled count by 64. A filled 31 block disc is 749 blocks or 11 stacks and 45."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does the calculator work for Bedrock?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The grid and the counts are the same in Java and Bedrock."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a pixel circle calculator?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Use the same tool. A pixel is the same as a block."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Minecraft Circle Calculator: Radius and Diameter and Block Count"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+  <!-- SEO:END -->
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="../index.html"><span class="logo-block"></span>Circle Generator</a>
+    <nav>
+      <details class="nav-tools" data-current>
+        <summary>Tools</summary>
+        <ul>
+          <li><a href="../index.html">Minecraft Circle Generator</a></li>
+          <li><a href="minecraft-oval-generator.html">Oval Generator</a></li>
+          <li><a href="minecraft-shape-generator.html">Shape Generator</a></li>
+          <li><a href="minecraft-arch-generator.html">Arch Generator</a></li>
+          <li><a href="minecraft-circle-calculator.html" aria-current="page">Circle Calculator</a></li>
+          <li><a href="minecraft-circle-chart.html">Circle Chart</a></li>
+          <li><a href="printable-circle-chart.html">Printable Chart</a></li>
+        </ul>
+      </details>
+      <a href="index.html">Guides</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="prose">
+      <p><a href="index.html">← All guides</a></p>
+      <h1>Minecraft Circle Calculator: Radius and Diameter and Block Count</h1>
+      <p class="byline">Last updated <time datetime="2026-12-06">December 6, 2026</time>. Every block count on this page is computed, not estimated.</p>
+
+<p>How many blocks does a circle take? What radius do I type into WorldEdit? Where do the edges land on my world coordinates? This Minecraft circle calculator answers all three. Enter a radius or a diameter and get the real block count for a thin ring or a thick ring or a filled disc. You also get stacks of 64 and shulker boxes and the total for a tower of many layers. Every number comes from counting actual blocks on the grid. That matters because the school formulas give the wrong answer for blocks.</p>
+    </article>
+    <!-- TOOL:START -->
+    <div class="tool-app" data-shape="circle">
+    <section class="tool">
+      <form class="controls" onsubmit="return false">
+        <div class="field">
+          <label for="shape">Shape</label>
+          <select id="shape">
+            <option value="circle">Circle</option>
+            <option value="ring">Ring with thick wall</option>
+            <option value="oval">Oval / ellipse</option>
+            <option value="half">Half circle</option>
+            <option value="quarter">Quarter circle / curve</option>
+            <option value="arch">Arch</option>
+            <option value="hexagon">Hexagon</option>
+            <option value="star">Star / pentagram</option>
+            <option value="sphere">Sphere</option>
+            <option value="dome">Dome</option>
+          </select>
+        </div>
+
+        <fieldset class="field" id="archTypeField" hidden>
+          <legend>Arch type</legend>
+          <div class="seg seg-3">
+            <label><input type="radio" name="archType" value="round" checked><span>Round</span></label>
+            <label><input type="radio" name="archType" value="flat"><span>Flat</span></label>
+            <label><input type="radio" name="archType" value="pointed"><span>Pointed</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field" id="hexField" hidden>
+          <label for="hexAxis">Hexagon points</label>
+          <select id="hexAxis">
+            <option value="ew">East and west (flat north and south)</option>
+            <option value="ns">North and south (flat east and west)</option>
+          </select>
+        </div>
+
+        <div class="field" id="starField" hidden>
+          <label for="points">Star points</label>
+          <input type="number" id="points" min="3" max="12" value="5">
+        </div>
+
+        <fieldset class="field" id="unitField">
+          <legend>Enter size as</legend>
+          <div class="seg seg-2">
+            <label><input type="radio" name="unit" value="diameter" checked><span>Diameter</span></label>
+            <label><input type="radio" name="unit" value="radius"><span>WorldEdit radius</span></label>
+          </div>
+        </fieldset>
+
+        <div class="size-row">
+          <div class="field">
+            <label for="width" id="widthLabel">Width</label>
+            <input type="number" id="width" min="1" max="256" value="21">
+          </div>
+          <div class="field" id="heightField">
+            <label for="height" id="heightLabel">Height</label>
+            <input type="number" id="height" min="1" max="256" value="21">
+          </div>
+        </div>
+        <p class="size-note" id="sizeNote"></p>
+        <label class="check" id="lockField"><input type="checkbox" id="lock" checked> Keep it round (width = height)</label>
+
+        <fieldset class="field">
+          <legend>Style</legend>
+          <div class="seg">
+            <label><input type="radio" name="style" value="thin" checked><span>Thin</span></label>
+            <label><input type="radio" name="style" value="thick"><span>Thick</span></label>
+            <label><input type="radio" name="style" value="filled"><span>Filled</span></label>
+            <label><input type="radio" name="style" value="custom"><span>Wall</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field" id="thicknessField" hidden>
+          <label for="thickness">Wall thickness: <output id="thicknessOut">2</output> blocks</label>
+          <input type="range" id="thickness" min="1" max="20" value="2">
+        </div>
+
+        <div class="field" id="layersField">
+          <label for="layers" id="layersLabel">Layers (blocks tall)</label>
+          <input type="number" id="layers" min="1" max="384" value="1">
+        </div>
+        <label class="check" id="uprightField"><input type="checkbox" id="upright"> Stand it upright (wall, window, tunnel)</label>
+
+        <div class="field" id="sliceField" hidden>
+          <label for="slice">Showing layer <output id="sliceOut">1</output> of <output id="sliceMax">1</output> (from the bottom)</label>
+          <input type="range" id="slice" min="1" max="1" value="1">
+        </div>
+
+        <div class="field">
+          <label for="zoom">Zoom</label>
+          <input type="range" id="zoom" min="2" max="40" value="20">
+        </div>
+
+        <div class="buttons">
+          <button type="button" id="clearMarks">Clear marks</button>
+          <button type="button" id="download">Save PNG</button>
+        </div>
+
+        <dl class="stats">
+          <div><dt id="perLayerLabel">Per layer</dt><dd id="statLayer">0</dd></div>
+          <div><dt>Total blocks</dt><dd id="statBlocks">0</dd></div>
+          <div><dt>Placed</dt><dd id="statPlaced">0</dd></div>
+          <div><dt>Stacks of 64</dt><dd id="statStacks">0</dd></div>
+          <div><dt>Shulker boxes</dt><dd id="statShulkers">0</dd></div>
+          <div><dt>WorldEdit radius</dt><dd id="statRadius">–</dd></div>
+        </dl>
+        <p class="hover-info" id="hoverInfo" aria-live="polite">Hover a block to see its position. Click it to mark it placed.</p>
+      </form>
+
+      <div class="canvas-wrap">
+        <canvas id="grid" aria-label="Block layout of the shape"></canvas>
+      </div>
+    </section>
+
+    <section class="tool-panels">
+      <div class="panel">
+        <div class="panel-head">
+          <h2 id="rowListTitle">Row list</h2>
+          <button type="button" class="small" id="copyRows">Copy</button>
+        </div>
+        <p class="panel-note" id="quarterSteps"></p>
+        <div class="row-list"><table id="rowList"><thead><tr><th id="rowHead">Row</th><th>Blocks</th><th>Columns counted from the west edge</th></tr></thead><tbody></tbody></table></div>
+      </div>
+
+      <div class="panel">
+        <h2>World coordinates</h2>
+        <p class="panel-note" id="coordHelp">Press F3 (Java) or turn on Show Coordinates (Bedrock). Stand on the block you want as the center and type its coordinates.</p>
+        <div class="coord-inputs">
+          <label>X <input type="number" id="cx" value="0"></label>
+          <label>Y <input type="number" id="cy" value="64"></label>
+          <label>Z <input type="number" id="cz" value="0"></label>
+        </div>
+        <dl class="coords" id="coordsOut"></dl>
+      </div>
+
+      <div class="panel">
+        <h2>Commands and files</h2>
+        <div class="field">
+          <label for="blockId">Block</label>
+          <input type="text" id="blockId" value="minecraft:stone" spellcheck="false">
+        </div>
+        <label class="check"><input type="checkbox" id="absCoords"> Use the world coordinates above</label>
+        <p class="panel-note" id="cmdHelp"></p>
+        <textarea id="commands" readonly rows="7" spellcheck="false"></textarea>
+        <div class="buttons buttons-wrap">
+          <button type="button" class="small" id="copyCmds">Copy commands</button>
+          <button type="button" class="small" id="dlFunction">.mcfunction</button>
+        </div>
+        <p class="panel-note">Schematic files (Java: Litematica, WorldEdit, structure block · Bedrock: structure block):</p>
+        <div class="buttons buttons-wrap">
+          <button type="button" class="small green" data-file="litematic">.litematic</button>
+          <button type="button" class="small green" data-file="schem">.schem</button>
+          <button type="button" class="small green" data-file="nbt">.nbt</button>
+          <button type="button" class="small green" data-file="mcstructure">.mcstructure</button>
+        </div>
+        <p class="panel-note">Images:</p>
+        <div class="buttons buttons-wrap">
+          <button type="button" class="small" id="pngNative">PNG 1 pixel per block</button>
+          <button type="button" class="small" id="printBtn">Print / PDF</button>
+        </div>
+        <p class="panel-note status" id="fileStatus" aria-live="polite"></p>
+      </div>
+    </section>
+  </div>
+    <!-- TOOL:END -->
+    <article class="prose">
+
+<figure class="blockart" data-scene="calc-1"><div class="blockart-stage"><img src="../images/calc-1.webp" alt="Minecraft circle calculator showing block counts for a 21 block circle" width="1200" height="545" loading="lazy" decoding="async"></div><figcaption>Minecraft circle calculator showing block counts for a 21 block circle</figcaption></figure>
+
+<h2>How to Use the Circle Calculator</h2>
+<ol>
+<li><strong>Enter the size.</strong> Type a diameter or switch to radius.</li>
+<li><strong>Pick the style.</strong> Thin ring or thick ring or filled disc or a wall of any thickness.</li>
+<li><strong>Add layers.</strong> Enter how many blocks tall. The total multiplies for you.</li>
+<li><strong>Read the shopping list.</strong> Blocks and stacks of 64 and shulker boxes.</li>
+<li><strong>Optional: enter the center coordinates</strong> to see where the edges land.</li>
+</ol>
+<h2>Radius vs Diameter in Minecraft</h2>
+<p>Two ideas of radius are used and they cause most confusion.</p>
+<ul>
+<li><strong>Diameter</strong> is the width of the circle in blocks from one edge to the other. A 21 block circle is 21 blocks wide.</li>
+<li><strong>WorldEdit radius</strong> counts blocks out from the center block not including it. So a radius of 10 gives 10 + 1 + 10 = 21 blocks across.</li>
+<li><strong>Geometric radius</strong> is half the diameter. For 21 blocks it is 10.5.</li>
+</ul>
+<p>The calculator works in diameters and converts for you:</p>
+<ul>
+<li>Diameter = WorldEdit radius × 2 + 1</li>
+<li>WorldEdit radius = (diameter minus 1) ÷ 2</li>
+</ul>
+<p>That second formula only gives a whole number for odd diameters. That is why WorldEdit cylinders are always odd.</p>
+<h2>Block Counts by WorldEdit Radius</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>WorldEdit radius</th>
+<th>Diameter</th>
+<th>Thin ring</th>
+<th>Thick ring</th>
+<th>Filled disc</th>
+<th>Filled in stacks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>5</td>
+<td>12</td>
+<td>16</td>
+<td>21</td>
+<td>21 blocks (under 1 stack)</td>
+</tr>
+<tr>
+<td>3</td>
+<td>7</td>
+<td>16</td>
+<td>24</td>
+<td>37</td>
+<td>37 blocks (under 1 stack)</td>
+</tr>
+<tr>
+<td>4</td>
+<td>9</td>
+<td>24</td>
+<td>32</td>
+<td>69</td>
+<td>1 stack and 5</td>
+</tr>
+<tr>
+<td>5</td>
+<td>11</td>
+<td>28</td>
+<td>40</td>
+<td>97</td>
+<td>1 stack and 33</td>
+</tr>
+<tr>
+<td>7</td>
+<td>15</td>
+<td>40</td>
+<td>56</td>
+<td>177</td>
+<td>2 stacks and 49</td>
+</tr>
+<tr>
+<td>10</td>
+<td>21</td>
+<td>56</td>
+<td>80</td>
+<td>349</td>
+<td>5 stacks and 29</td>
+</tr>
+<tr>
+<td>12</td>
+<td>25</td>
+<td>68</td>
+<td>96</td>
+<td>489</td>
+<td>7 stacks and 41</td>
+</tr>
+<tr>
+<td>15</td>
+<td>31</td>
+<td>84</td>
+<td>120</td>
+<td>749</td>
+<td>11 stacks and 45</td>
+</tr>
+<tr>
+<td>20</td>
+<td>41</td>
+<td>112</td>
+<td>160</td>
+<td>1313</td>
+<td>20 stacks and 33</td>
+</tr>
+<tr>
+<td>25</td>
+<td>51</td>
+<td>144</td>
+<td>200</td>
+<td>2053</td>
+<td>32 stacks and 5</td>
+</tr>
+<tr>
+<td>30</td>
+<td>61</td>
+<td>172</td>
+<td>240</td>
+<td>2933</td>
+<td>45 stacks and 53</td>
+</tr>
+<tr>
+<td>40</td>
+<td>81</td>
+<td>228</td>
+<td>320</td>
+<td>5169</td>
+<td>80 stacks and 49</td>
+</tr>
+<tr>
+<td>50</td>
+<td>101</td>
+<td>284</td>
+<td>400</td>
+<td>8021</td>
+<td>125 stacks and 21</td>
+</tr>
+<tr>
+<td>64</td>
+<td>129</td>
+<td>364</td>
+<td>512</td>
+<td>13085</td>
+<td>204 stacks and 29</td>
+</tr>
+</tbody>
+</table></div>
+<p>So the common search for a <strong>radius 30 circle</strong> means a 61 block circle. Its thin ring takes 172 blocks. Its quarter step pattern from the top row to the middle is:</p>
+<p>6 · 4 · 3 · 2 · 1 · 2 · 1 · 2 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1</p>
+<h2>Why π Gives the Wrong Number</h2>
+<p>The smooth circle formulas are circumference = π × d and area = π × d² ÷ 4. They describe a perfect curve. Blocks are squares so the real count is different. This table compares them.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Diameter</th>
+<th>π × d (smooth circumference)</th>
+<th>Thin ring</th>
+<th>Thick ring</th>
+<th>π × d² ÷ 4 (smooth area)</th>
+<th>Filled disc</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5</td>
+<td>15.7</td>
+<td>12</td>
+<td>16</td>
+<td>19.6</td>
+<td>21</td>
+</tr>
+<tr>
+<td>9</td>
+<td>28.3</td>
+<td>24</td>
+<td>32</td>
+<td>63.6</td>
+<td>69</td>
+</tr>
+<tr>
+<td>11</td>
+<td>34.6</td>
+<td>28</td>
+<td>40</td>
+<td>95.0</td>
+<td>97</td>
+</tr>
+<tr>
+<td>15</td>
+<td>47.1</td>
+<td>40</td>
+<td>56</td>
+<td>176.7</td>
+<td>177</td>
+</tr>
+<tr>
+<td>21</td>
+<td>66.0</td>
+<td>56</td>
+<td>80</td>
+<td>346.4</td>
+<td>349</td>
+</tr>
+<tr>
+<td>31</td>
+<td>97.4</td>
+<td>84</td>
+<td>120</td>
+<td>754.8</td>
+<td>749</td>
+</tr>
+<tr>
+<td>41</td>
+<td>128.8</td>
+<td>112</td>
+<td>160</td>
+<td>1320.3</td>
+<td>1313</td>
+</tr>
+<tr>
+<td>51</td>
+<td>160.2</td>
+<td>144</td>
+<td>200</td>
+<td>2042.8</td>
+<td>2053</td>
+</tr>
+<tr>
+<td>64</td>
+<td>201.1</td>
+<td>180</td>
+<td>252</td>
+<td>3217.0</td>
+<td>3228</td>
+</tr>
+<tr>
+<td>100</td>
+<td>314.2</td>
+<td>280</td>
+<td>396</td>
+<td>7854.0</td>
+<td>7860</td>
+</tr>
+</tbody>
+</table></div>
+<p>Two things stand out.</p>
+<ul>
+<li><strong>Rings take fewer blocks than π × d.</strong> A thin ring only needs blocks that touch at corners on the diagonal. So a thin ring uses about 2.7 to 2.8 blocks per block of width not 3.14. Buying π × d blocks leaves you with about 12 to 30 percent spare for the sizes in this table. Small circles waste the most.</li>
+<li><strong>Filled discs are close to the area formula</strong> but never exact. They can be a few blocks over or under.</li>
+</ul>
+<p>Rule of thumb when you have no calculator:</p>
+<ul>
+<li>Thin ring ≈ 2.8 × diameter</li>
+<li>Thick ring ≈ 3.8 to 4 × diameter</li>
+<li>Filled disc ≈ 0.785 × diameter²</li>
+</ul>
+<p>Use these only to estimate. Use the table for the real list.</p>
+<h2>Walls Thicker Than One Block</h2>
+<p>Castle walls and silos often need 2 or 3 blocks of thickness. The calculator subtracts a smaller circle from the outer one.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Diameter</th>
+<th>1 block wall</th>
+<th>2 block wall</th>
+<th>3 block wall</th>
+<th>4 block wall</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>11</td>
+<td>28</td>
+<td>52</td>
+<td>76</td>
+<td>88</td>
+</tr>
+<tr>
+<td>15</td>
+<td>40</td>
+<td>76</td>
+<td>108</td>
+<td>132</td>
+</tr>
+<tr>
+<td>21</td>
+<td>56</td>
+<td>108</td>
+<td>172</td>
+<td>212</td>
+</tr>
+<tr>
+<td>25</td>
+<td>68</td>
+<td>132</td>
+<td>196</td>
+<td>248</td>
+</tr>
+<tr>
+<td>31</td>
+<td>84</td>
+<td>164</td>
+<td>248</td>
+<td>328</td>
+</tr>
+<tr>
+<td>41</td>
+<td>112</td>
+<td>220</td>
+<td>332</td>
+<td>436</td>
+</tr>
+<tr>
+<td>51</td>
+<td>144</td>
+<td>304</td>
+<td>444</td>
+<td>580</td>
+</tr>
+<tr>
+<td>64</td>
+<td>180</td>
+<td>376</td>
+<td>568</td>
+<td>748</td>
+</tr>
+</tbody>
+</table></div>
+<p>A 21 block tower with a 2 block wall uses 108 blocks per layer. With a 3 block wall it uses 172.</p>
+<h2>Layers and Towers</h2>
+<p>Multiply the ring count by the height. Here it is worked out for common towers.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Diameter</th>
+<th>Thin ring per layer</th>
+<th>5 layers</th>
+<th>10 layers</th>
+<th>20 layers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>9</td>
+<td>24</td>
+<td>120 (1 stack and 56)</td>
+<td>240 (3 stacks and 48)</td>
+<td>480 (7 stacks and 32)</td>
+</tr>
+<tr>
+<td>11</td>
+<td>28</td>
+<td>140 (2 stacks and 12)</td>
+<td>280 (4 stacks and 24)</td>
+<td>560 (8 stacks and 48)</td>
+</tr>
+<tr>
+<td>15</td>
+<td>40</td>
+<td>200 (3 stacks and 8)</td>
+<td>400 (6 stacks and 16)</td>
+<td>800 (12 stacks and 32)</td>
+</tr>
+<tr>
+<td>21</td>
+<td>56</td>
+<td>280 (4 stacks and 24)</td>
+<td>560 (8 stacks and 48)</td>
+<td>1120 (17 stacks and 32)</td>
+</tr>
+<tr>
+<td>25</td>
+<td>68</td>
+<td>340 (5 stacks and 20)</td>
+<td>680 (10 stacks and 40)</td>
+<td>1360 (21 stacks and 16)</td>
+</tr>
+<tr>
+<td>31</td>
+<td>84</td>
+<td>420 (6 stacks and 36)</td>
+<td>840 (13 stacks and 8)</td>
+<td>1680 (26 stacks and 16)</td>
+</tr>
+</tbody>
+</table></div>
+<p>A shulker box holds 27 stacks or 1728 blocks. A 20 layer 31 block tower needs 1680 blocks which fits in one shulker box.</p>
+<h2>Finding the Edges on Your World Coordinates</h2>
+<p>Press F3 in Java or turn on Show Coordinates in Bedrock. Stand on the block you want as the center. Say it is X 100 and Z 200.</p>
+<ul>
+<li>For a 21 block circle the WorldEdit radius is 10.</li>
+<li>The west edge is at X 90 and the east edge at X 110.</li>
+<li>The north edge is at Z 190 and the south edge at Z 210.</li>
+</ul>
+<p>In general the edges are the center plus or minus the WorldEdit radius. For an even circle there is no center block. A 20 block circle centered between blocks spans 20 blocks. Pick a corner block and count 20 across.</p>
+<figure class="blockart" data-scene="calc-2"><div class="blockart-stage"><img src="../images/calc-2.webp" alt="Minecraft circle radius and coordinates for the four edges" width="1200" height="750" loading="lazy" decoding="async"></div><figcaption>Minecraft circle radius and coordinates for the four edges</figcaption></figure>
+
+<h2>Filled Circle Row Widths</h2>
+<p>For floors and ponds the calculator also lists the width of every row. Build the middle row first and work outward.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Diameter</th>
+<th>Filled row widths from the top row to the middle row</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5</td>
+<td>3 · 5 · 5</td>
+</tr>
+<tr>
+<td>7</td>
+<td>3 · 5 · 7 · 7</td>
+</tr>
+<tr>
+<td>9</td>
+<td>5 · 7 · 9 · 9 · 9</td>
+</tr>
+<tr>
+<td>11</td>
+<td>5 · 7 · 9 · 11 · 11 · 11</td>
+</tr>
+<tr>
+<td>13</td>
+<td>5 · 9 · 11 · 11 · 13 · 13 · 13</td>
+</tr>
+<tr>
+<td>15</td>
+<td>5 · 9 · 11 · 13 · 13 · 15 · 15 · 15</td>
+</tr>
+<tr>
+<td>21</td>
+<td>7 · 11 · 13 · 15 · 17 · 19 · 19 · 21 · 21 · 21 · 21</td>
+</tr>
+<tr>
+<td>25</td>
+<td>7 · 11 · 15 · 17 · 19 · 21 · 21 · 23 · 23 · 25 · 25 · 25 · 25</td>
+</tr>
+<tr>
+<td>31</td>
+<td>7 · 13 · 17 · 19 · 21 · 23 · 25 · 27 · 27 · 29 · 29 · 29 · 31 · 31 · 31 · 31</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Pixel Circle Calculator</h2>
+<p>The same counts apply to pixel art. One block equals one pixel. A 16 pixel circle has 44 pixels in a thin outline. See the <a href="pixel-circle-chart.html">pixel circle chart</a> for sprite sizes.</p>
+<h2>How the Math Works</h2>
+<p>The calculator lays the block grid over a true circle with a diameter equal to your size. It counts every block whose center is inside the circle. That is the filled disc. Blocks in the disc with an empty neighbor on one of their four sides form the thin ring. Blocks with an empty neighbor on any of their eight sides form the thick ring. For thick walls it removes the inside of a circle two blocks narrower for each extra block of wall. It uses whole numbers only so the counts are exact. The counts match widely used charts for the same method.</p>
+<h2>Related Tools</h2>
+<ul>
+<li><a href="../index.html">Minecraft circle generator</a> with the full grid</li>
+<li><a href="minecraft-circle-chart.html">Minecraft circle chart</a> from 5 to 64</li>
+<li><a href="minecraft-circle-sizes.html">Minecraft circle sizes</a> up to 256</li>
+<li><a href="how-to-make-a-circle-in-minecraft.html">How to make a circle in Minecraft</a></li>
+<li><a href="circle-generator.html">Circle generator for any grid</a></li>
+<li><a href="pixel-circle-chart.html">Pixel circle chart</a></li>
+<li><a href="minecraft-oval-generator.html">Oval generator</a></li>
+<li><a href="minecraft-shape-generator.html">Shape generator</a></li>
+<li><a href="minecraft-arch-generator.html">Arch generator</a></li>
+</ul>
+<h2>Frequently Asked Questions</h2>
+<h3>How many blocks are in a Minecraft circle?</h3>
+<p>It depends on the size and style. A 21 block circle takes 56 blocks as a thin ring and 80 as a thick ring and 349 when filled.</p>
+<h3>What is the formula for a circle in Minecraft?</h3>
+<p>There is no exact formula for blocks. Estimate with 2.8 × diameter for a thin ring and 0.785 × diameter² for a filled disc. Use the calculator for exact counts.</p>
+<h3>How do I convert radius to diameter in Minecraft?</h3>
+<p>For WorldEdit multiply the radius by 2 and add 1. A radius of 15 is 31 blocks across.</p>
+<h3>How big is a radius 30 circle in Minecraft?</h3>
+<p>61 blocks across. 172 blocks for a thin ring and 2933 for a filled disc.</p>
+<h3>How many stacks do I need for a filled circle?</h3>
+<p>Divide the filled count by 64. A filled 31 block disc is 749 blocks or 11 stacks and 45.</p>
+<h3>Does the calculator work for Bedrock?</h3>
+<p>Yes. The grid and the counts are the same in Java and Bedrock.</p>
+<h3>Is there a pixel circle calculator?</h3>
+<p>Yes. Use the same tool. A pixel is the same as a block.</p>
+      <p><a href="../index.html">Open the circle generator →</a></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
+  </footer>
+
+  <script src="../js/shapes.js"></script>
+  <script src="../js/export.js"></script>
+  <script src="../js/generator.js"></script>
+  <script src="../js/blockart.js"></script>
+  <script src="../js/nav.js"></script>
+  <script src="../js/cursor.js"></script>
+</body>
+</html>

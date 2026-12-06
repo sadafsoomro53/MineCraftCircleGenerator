@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Circle Generator: Draw Perfect Circles on a Grid</title>
+  <meta name="description" content="Circle generator and circle maker for grids and blocks and pixels. Pick a width and get exact cells per row plus circle formulas and templates.">
+  <link rel="stylesheet" href="../css/style.css">
+  <!-- SEO:START -->
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:site_name" content="Minecraft Circle Generator">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Circle Generator: Draw Perfect Circles on a Grid">
+  <meta property="og:description" content="Circle generator and circle maker for grids and blocks and pixels. Pick a width and get exact cells per row plus circle formulas and templates.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Circle Generator: Draw Perfect Circles on a Grid">
+  <meta name="twitter:description" content="Circle generator and circle maker for grids and blocks and pixels. Pick a width and get exact cells per row plus circle formulas and templates.">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "name": "Grid Circle Generator",
+   "description": "Circle generator and circle maker for grids and blocks and pixels. Pick a width and get exact cells per row plus circle formulas and templates.",
+   "applicationCategory": "DesignApplication",
+   "operatingSystem": "Any (runs in the browser)",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "featureList": [
+    "Exact block grid",
+    "Thin, thick, filled and custom wall styles",
+    "WorldEdit radius input",
+    "Row list with column numbers",
+    "Stacks of 64 and shulker box counts",
+    "World coordinates of the edges",
+    "/fill commands and .mcfunction",
+    ".litematic, .schem, .nbt and .mcstructure export",
+    "PNG and print"
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Circle Generator: Make a Perfect Circle on Any Grid",
+   "description": "Circle generator and circle maker for grids and blocks and pixels. Pick a width and get exact cells per row plus circle formulas and templates.",
+   "dateModified": "2026-12-06",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Minecraft Circle Generator"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is a circle generator?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is a tool that turns a size into a circle. This one draws the circle on a grid so you can copy it cell by cell."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I make a perfect circle on graph paper?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pick an odd width. Mark the center cell. Copy one quarter from the generator. Mirror it to the other three quarters."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the best circle maker for Minecraft?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Use the Minecraft circle generator. It shows block counts and stacks of 64 and the row list."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I make a circle template to print?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Download the grid image and print it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does my grid circle look square?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is probably too small. Under 9 cells there are not enough steps to show a curve. Try 15 or more."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can the circle tool make ovals?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Use the oval generator and set a different width and height."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I find the area of a circle?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Multiply π by the radius squared. A circle with radius 10 has an area of about 314.16."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Circle Generator: Make a Perfect Circle on Any Grid"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+  <!-- SEO:END -->
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="../index.html"><span class="logo-block"></span>Circle Generator</a>
+    <nav>
+      <details class="nav-tools">
+        <summary>Tools</summary>
+        <ul>
+          <li><a href="../index.html">Minecraft Circle Generator</a></li>
+          <li><a href="minecraft-oval-generator.html">Oval Generator</a></li>
+          <li><a href="minecraft-shape-generator.html">Shape Generator</a></li>
+          <li><a href="minecraft-arch-generator.html">Arch Generator</a></li>
+          <li><a href="minecraft-circle-calculator.html">Circle Calculator</a></li>
+          <li><a href="minecraft-circle-chart.html">Circle Chart</a></li>
+          <li><a href="printable-circle-chart.html">Printable Chart</a></li>
+        </ul>
+      </details>
+      <a href="index.html">Guides</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="prose">
+      <p><a href="index.html">← All guides</a></p>
+      <h1>Circle Generator: Make a Perfect Circle on Any Grid</h1>
+      <p class="byline">Last updated <time datetime="2026-12-06">December 6, 2026</time>. Every block count on this page is computed, not estimated.</p>
+
+<p>This circle generator draws a circle on a square grid. Enter a width and it marks every cell that belongs to the circle. Use it for Minecraft builds and pixel art and cross stitch and bead patterns or any job where a circle has to be made of squares. If you need a smooth vector circle for a website or a logo we cover that too further down.</p>
+    </article>
+    <!-- TOOL:START -->
+    <div class="tool-app" data-shape="circle">
+    <section class="tool">
+      <form class="controls" onsubmit="return false">
+        <div class="field">
+          <label for="shape">Shape</label>
+          <select id="shape">
+            <option value="circle">Circle</option>
+            <option value="ring">Ring with thick wall</option>
+            <option value="oval">Oval / ellipse</option>
+            <option value="half">Half circle</option>
+            <option value="quarter">Quarter circle / curve</option>
+            <option value="arch">Arch</option>
+            <option value="hexagon">Hexagon</option>
+            <option value="star">Star / pentagram</option>
+            <option value="sphere">Sphere</option>
+            <option value="dome">Dome</option>
+          </select>
+        </div>
+
+        <fieldset class="field" id="archTypeField" hidden>
+          <legend>Arch type</legend>
+          <div class="seg seg-3">
+            <label><input type="radio" name="archType" value="round" checked><span>Round</span></label>
+            <label><input type="radio" name="archType" value="flat"><span>Flat</span></label>
+            <label><input type="radio" name="archType" value="pointed"><span>Pointed</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field" id="hexField" hidden>
+          <label for="hexAxis">Hexagon points</label>
+          <select id="hexAxis">
+            <option value="ew">East and west (flat north and south)</option>
+            <option value="ns">North and south (flat east and west)</option>
+          </select>
+        </div>
+
+        <div class="field" id="starField" hidden>
+          <label for="points">Star points</label>
+          <input type="number" id="points" min="3" max="12" value="5">
+        </div>
+
+        <fieldset class="field" id="unitField">
+          <legend>Enter size as</legend>
+          <div class="seg seg-2">
+            <label><input type="radio" name="unit" value="diameter" checked><span>Diameter</span></label>
+            <label><input type="radio" name="unit" value="radius"><span>WorldEdit radius</span></label>
+          </div>
+        </fieldset>
+
+        <div class="size-row">
+          <div class="field">
+            <label for="width" id="widthLabel">Width</label>
+            <input type="number" id="width" min="1" max="256" value="21">
+          </div>
+          <div class="field" id="heightField">
+            <label for="height" id="heightLabel">Height</label>
+            <input type="number" id="height" min="1" max="256" value="21">
+          </div>
+        </div>
+        <p class="size-note" id="sizeNote"></p>
+        <label class="check" id="lockField"><input type="checkbox" id="lock" checked> Keep it round (width = height)</label>
+
+        <fieldset class="field">
+          <legend>Style</legend>
+          <div class="seg">
+            <label><input type="radio" name="style" value="thin" checked><span>Thin</span></label>
+            <label><input type="radio" name="style" value="thick"><span>Thick</span></label>
+            <label><input type="radio" name="style" value="filled"><span>Filled</span></label>
+            <label><input type="radio" name="style" value="custom"><span>Wall</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field" id="thicknessField" hidden>
+          <label for="thickness">Wall thickness: <output id="thicknessOut">2</output> blocks</label>
+          <input type="range" id="thickness" min="1" max="20" value="2">
+        </div>
+
+        <div class="field" id="layersField">
+          <label for="layers" id="layersLabel">Layers (blocks tall)</label>
+          <input type="number" id="layers" min="1" max="384" value="1">
+        </div>
+        <label class="check" id="uprightField"><input type="checkbox" id="upright"> Stand it upright (wall, window, tunnel)</label>
+
+        <div class="field" id="sliceField" hidden>
+          <label for="slice">Showing layer <output id="sliceOut">1</output> of <output id="sliceMax">1</output> (from the bottom)</label>
+          <input type="range" id="slice" min="1" max="1" value="1">
+        </div>
+
+        <div class="field">
+          <label for="zoom">Zoom</label>
+          <input type="range" id="zoom" min="2" max="40" value="20">
+        </div>
+
+        <div class="buttons">
+          <button type="button" id="clearMarks">Clear marks</button>
+          <button type="button" id="download">Save PNG</button>
+        </div>
+
+        <dl class="stats">
+          <div><dt id="perLayerLabel">Per layer</dt><dd id="statLayer">0</dd></div>
+          <div><dt>Total blocks</dt><dd id="statBlocks">0</dd></div>
+          <div><dt>Placed</dt><dd id="statPlaced">0</dd></div>
+          <div><dt>Stacks of 64</dt><dd id="statStacks">0</dd></div>
+          <div><dt>Shulker boxes</dt><dd id="statShulkers">0</dd></div>
+          <div><dt>WorldEdit radius</dt><dd id="statRadius">–</dd></div>
+        </dl>
+        <p class="hover-info" id="hoverInfo" aria-live="polite">Hover a block to see its position. Click it to mark it placed.</p>
+      </form>
+
+      <div class="canvas-wrap">
+        <canvas id="grid" aria-label="Block layout of the shape"></canvas>
+      </div>
+    </section>
+
+    <section class="tool-panels">
+      <div class="panel">
+        <div class="panel-head">
+          <h2 id="rowListTitle">Row list</h2>
+          <button type="button" class="small" id="copyRows">Copy</button>
+        </div>
+        <p class="panel-note" id="quarterSteps"></p>
+        <div class="row-list"><table id="rowList"><thead><tr><th id="rowHead">Row</th><th>Blocks</th><th>Columns counted from the west edge</th></tr></thead><tbody></tbody></table></div>
+      </div>
+
+      <div class="panel">
+        <h2>World coordinates</h2>
+        <p class="panel-note" id="coordHelp">Press F3 (Java) or turn on Show Coordinates (Bedrock). Stand on the block you want as the center and type its coordinates.</p>
+        <div class="coord-inputs">
+          <label>X <input type="number" id="cx" value="0"></label>
+          <label>Y <input type="number" id="cy" value="64"></label>
+          <label>Z <input type="number" id="cz" value="0"></label>
+        </div>
+        <dl class="coords" id="coordsOut"></dl>
+      </div>
+
+      <div class="panel">
+        <h2>Commands and files</h2>
+        <div class="field">
+          <label for="blockId">Block</label>
+          <input type="text" id="blockId" value="minecraft:stone" spellcheck="false">
+        </div>
+        <label class="check"><input type="checkbox" id="absCoords"> Use the world coordinates above</label>
+        <p class="panel-note" id="cmdHelp"></p>
+        <textarea id="commands" readonly rows="7" spellcheck="false"></textarea>
+        <div class="buttons buttons-wrap">
+          <button type="button" class="small" id="copyCmds">Copy commands</button>
+          <button type="button" class="small" id="dlFunction">.mcfunction</button>
+        </div>
+        <p class="panel-note">Schematic files (Java: Litematica, WorldEdit, structure block · Bedrock: structure block):</p>
+        <div class="buttons buttons-wrap">
+          <button type="button" class="small green" data-file="litematic">.litematic</button>
+          <button type="button" class="small green" data-file="schem">.schem</button>
+          <button type="button" class="small green" data-file="nbt">.nbt</button>
+          <button type="button" class="small green" data-file="mcstructure">.mcstructure</button>
+        </div>
+        <p class="panel-note">Images:</p>
+        <div class="buttons buttons-wrap">
+          <button type="button" class="small" id="pngNative">PNG 1 pixel per block</button>
+          <button type="button" class="small" id="printBtn">Print / PDF</button>
+        </div>
+        <p class="panel-note status" id="fileStatus" aria-live="polite"></p>
+      </div>
+    </section>
+  </div>
+    <!-- TOOL:END -->
+    <article class="prose">
+
+<figure class="blockart" data-scene="cg-1"><div class="blockart-stage"><img src="../images/cg-1.webp" alt="Circle generator drawing a circle on a grid" width="1200" height="675" loading="lazy" decoding="async"></div><figcaption>Circle generator drawing a circle on a grid</figcaption></figure>
+
+<h2>Which Circle Generator Do You Need?</h2>
+<p>People search for a circle maker for very different jobs. Pick the row that matches yours.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>What you are making</th>
+<th>What you need</th>
+<th>Where to get it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A Minecraft build</td>
+<td>Block grid with counts per row</td>
+<td><a href="../index.html">Minecraft circle generator</a></td>
+</tr>
+<tr>
+<td>Pixel art or a sprite</td>
+<td>Pixel perfect circle at small sizes</td>
+<td><a href="pixel-circle-chart.html">Pixel circle chart</a></td>
+</tr>
+<tr>
+<td>Cross stitch or knitting or beads</td>
+<td>Grid circle with run counts</td>
+<td>This page</td>
+</tr>
+<tr>
+<td>A stretched shape</td>
+<td>Oval with width and height</td>
+<td><a href="minecraft-oval-generator.html">Oval generator</a></td>
+</tr>
+<tr>
+<td>Half circles and hexagons</td>
+<td>Other grid shapes</td>
+<td><a href="minecraft-shape-generator.html">Shape generator</a></td>
+</tr>
+<tr>
+<td>A logo or web graphic</td>
+<td>Smooth vector circle</td>
+<td>SVG section below</td>
+</tr>
+<tr>
+<td>Homework or geometry</td>
+<td>Radius and area and circumference</td>
+<td>Formula section below</td>
+</tr>
+</tbody>
+</table></div>
+<h2>How to Use the Grid Circle Generator</h2>
+<ol>
+<li><strong>Enter the width</strong> in cells. That is the diameter.</li>
+<li><strong>Choose the outline.</strong> Thin gives the lightest line. Thick closes the diagonal gaps. Filled colors every cell inside.</li>
+<li><strong>Read the grid.</strong> Each square is one cell. The center lines show where to start counting.</li>
+<li><strong>Copy the row list</strong> or download the image.</li>
+<li><strong>Transfer it.</strong> Work from the center row outward and mirror each quarter.</li>
+</ol>
+<h2>Why a Circle on a Grid Is Hard</h2>
+<p>A circle is smooth. A grid is made of squares. Every grid circle is a staircase that our eyes read as round. The trick is to place the steps so they are even and symmetric. Long straight runs go at the top and bottom and sides. Short single steps go near the diagonals. If you guess by eye one side usually bulges.</p>
+<p>A generator solves this with one simple rule. A cell is part of the circle when its center lies inside the true circle. That rule gives the same shape on all four sides and on both diagonals. It also handles odd and even widths correctly.</p>
+<h2>Odd and Even Widths</h2>
+<ul>
+<li><strong>Odd width</strong> such as 15 or 25. There is one center cell. The top row has an odd number of cells. Easiest to count from.</li>
+<li><strong>Even width</strong> such as 16 or 24. The center falls on a grid line so the middle is a 2 × 2 cluster. Use this when your design must split cleanly into halves.</li>
+</ul>
+<p>Neither is wrong. They are two families of shapes. Change the width by one and the top row changes length.</p>
+<h2>Grid Circle Templates by Size</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Grid circle width</th>
+<th>Cells in a thin outline</th>
+<th>Cells in a thick outline</th>
+<th>Cells when filled</th>
+<th>How round it looks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5</td>
+<td>12</td>
+<td>16</td>
+<td>21</td>
+<td>blocky</td>
+</tr>
+<tr>
+<td>9</td>
+<td>24</td>
+<td>32</td>
+<td>69</td>
+<td>almost round</td>
+</tr>
+<tr>
+<td>15</td>
+<td>40</td>
+<td>56</td>
+<td>177</td>
+<td>round</td>
+</tr>
+<tr>
+<td>25</td>
+<td>68</td>
+<td>96</td>
+<td>489</td>
+<td>smooth</td>
+</tr>
+<tr>
+<td>51</td>
+<td>144</td>
+<td>200</td>
+<td>2053</td>
+<td>very smooth</td>
+</tr>
+<tr>
+<td>101</td>
+<td>284</td>
+<td>400</td>
+<td>8021</td>
+<td>very smooth</td>
+</tr>
+</tbody>
+</table></div>
+<p>Here is a 15 cell circle as text. A # is a filled cell and a dot is empty.</p>
+<figure class="blockart blockart-grid" data-grid="·····#####·····|···##·····##···|··#·········#··|·#···········#·|·#···········#·|#·············#|#·············#|#·············#|#·············#|#·············#|·#···········#·|·#···········#·|··#·········#··|···##·····##···|·····#####·····" data-upright="0"><div class="blockart-stage"></div><figcaption>15 × 15 grid, 40 blocks, seen from above. <details><summary>Text version</summary><pre>·····#####·····
+···##·····##···
+··#·········#··
+·#···········#·
+·#···········#·
+#·············#
+#·············#
+#·············#
+#·············#
+#·············#
+·#···········#·
+·#···········#·
+··#·········#··
+···##·····##···
+·····#####·····</pre></details></figcaption></figure>
+
+<p>And its row list. Columns count from the left edge.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Row</th>
+<th>Blocks</th>
+<th>Columns counted from the west edge</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>5</td>
+<td>6 to 10</td>
+</tr>
+<tr>
+<td>2</td>
+<td>4</td>
+<td>4 to 5 and 11 to 12</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2</td>
+<td>3 and 13</td>
+</tr>
+<tr>
+<td>4</td>
+<td>2</td>
+<td>2 and 14</td>
+</tr>
+<tr>
+<td>5</td>
+<td>2</td>
+<td>2 and 14</td>
+</tr>
+<tr>
+<td>6</td>
+<td>2</td>
+<td>1 and 15</td>
+</tr>
+<tr>
+<td>7</td>
+<td>2</td>
+<td>1 and 15</td>
+</tr>
+<tr>
+<td>8</td>
+<td>2</td>
+<td>1 and 15</td>
+</tr>
+<tr>
+<td>9</td>
+<td>2</td>
+<td>1 and 15</td>
+</tr>
+<tr>
+<td>10</td>
+<td>2</td>
+<td>1 and 15</td>
+</tr>
+<tr>
+<td>11</td>
+<td>2</td>
+<td>2 and 14</td>
+</tr>
+<tr>
+<td>12</td>
+<td>2</td>
+<td>2 and 14</td>
+</tr>
+<tr>
+<td>13</td>
+<td>2</td>
+<td>3 and 13</td>
+</tr>
+<tr>
+<td>14</td>
+<td>4</td>
+<td>4 to 5 and 11 to 12</td>
+</tr>
+<tr>
+<td>15</td>
+<td>5</td>
+<td>6 to 10</td>
+</tr>
+</tbody>
+</table></div>
+<p>For every size from 5 to 64 see the <a href="minecraft-circle-chart.html">Minecraft circle chart</a>. The shapes are identical. Only the word block changes to cell.</p>
+<h2>Perfect Circle Maker Tips</h2>
+<ul>
+<li><strong>Draw the center lines first.</strong> Mark the middle row and middle column. Count from them.</li>
+<li><strong>Build or stitch one quarter.</strong> Then mirror it. A single wrong step shows when quarters do not match.</li>
+<li><strong>Go bigger for smoother curves.</strong> Under 9 cells a circle looks like a rounded square. From about 25 cells it reads as smooth.</li>
+<li><strong>Use thick outlines for thread and beads.</strong> A thin outline has cells that touch only at corners. In beadwork or stitching that can look broken. A thick outline joins every cell along a side.</li>
+<li><strong>Count the total.</strong> The generator gives the total cells. Compare it when you finish.</li>
+</ul>
+<figure class="blockart" data-scene="cg-2"><div class="blockart-stage"><img src="../images/cg-2.webp" alt="Grid circle template used for cross stitch and beads" width="1200" height="600" loading="lazy" decoding="async"></div><figcaption>Grid circle template used for cross stitch and beads</figcaption></figure>
+
+<h2>Circle Formulas</h2>
+<p>Sometimes you need the numbers rather than the drawing. These are the standard formulas.</p>
+<ul>
+<li>Diameter = 2 × radius</li>
+<li>Circumference = 2 × π × radius</li>
+<li>Area = π × radius²</li>
+<li>π is about 3.14159</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Radius</th>
+<th>Diameter</th>
+<th>Circumference (2 × π × r)</th>
+<th>Area (π × r²)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>2</td>
+<td>6.28</td>
+<td>3.14</td>
+</tr>
+<tr>
+<td>2</td>
+<td>4</td>
+<td>12.57</td>
+<td>12.57</td>
+</tr>
+<tr>
+<td>5</td>
+<td>10</td>
+<td>31.42</td>
+<td>78.54</td>
+</tr>
+<tr>
+<td>10</td>
+<td>20</td>
+<td>62.83</td>
+<td>314.16</td>
+</tr>
+<tr>
+<td>12.5</td>
+<td>25</td>
+<td>78.54</td>
+<td>490.87</td>
+</tr>
+<tr>
+<td>25</td>
+<td>50</td>
+<td>157.08</td>
+<td>1963.50</td>
+</tr>
+<tr>
+<td>50</td>
+<td>100</td>
+<td>314.16</td>
+<td>7853.98</td>
+</tr>
+<tr>
+<td>100</td>
+<td>200</td>
+<td>628.32</td>
+<td>31415.93</td>
+</tr>
+</tbody>
+</table></div>
+<p>A grid circle never matches these numbers exactly because cells are whole squares. A filled 21 cell circle has 349 cells while the smooth area is about 346.4. A thin outline is longer than the smooth circumference because it goes around corners. The <a href="minecraft-circle-calculator.html">circle calculator</a> compares both for every size.</p>
+<h2>Making a Smooth Circle for Web or Print</h2>
+<p>If you need a vector circle and not a grid this short SVG draws a black ring 60 units in radius:</p>
+<pre><code>&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 200 200&quot;&gt;&lt;circle cx=&quot;100&quot; cy=&quot;100&quot; r=&quot;60&quot; fill=&quot;none&quot; stroke=&quot;black&quot;/&gt;&lt;/svg&gt;
+</code></pre>
+<p>Change r for the radius. Change fill to a color for a solid disc. Paste it into an HTML page or open it in a vector editor. For anything on a grid come back to the generator above.</p>
+<h2>Random and Repeated Circles</h2>
+<p>Some designers want many circles at once such as polka dot patterns or bubble backgrounds. A grid circle generator is not built for that. Draw one grid circle here and repeat it in your editor. Keep every copy on the same grid size so the steps line up.</p>
+<h2>How the Math Works</h2>
+<p>For a width d the generator places the grid over a circle with radius d ÷ 2. A cell is filled when the distance from the circle center to the center of the cell is no more than the radius. The thin outline keeps filled cells that have an empty neighbor on one of their four sides. The thick outline keeps filled cells that have an empty neighbor on any of their eight sides. All math uses whole numbers so there are no rounding errors.</p>
+<h2>Related Tools and Guides</h2>
+<ul>
+<li><a href="../index.html">Minecraft circle generator</a> for block builds</li>
+<li><a href="minecraft-circle-chart.html">Minecraft circle chart</a> with every size from 5 to 64</li>
+<li><a href="pixel-circle-chart.html">Pixel circle chart</a> for sprites and pixel art</li>
+<li><a href="how-to-make-a-circle-in-minecraft.html">How to make a circle in Minecraft</a> step by step</li>
+<li><a href="minecraft-circle-calculator.html">Circle calculator</a> for radius and area and block counts</li>
+<li><a href="minecraft-circle-sizes.html">Circle sizes</a> reference to 256</li>
+<li><a href="minecraft-oval-generator.html">Oval generator</a> for ellipses</li>
+<li><a href="minecraft-shape-generator.html">Shape generator</a> for half circles and hexagons</li>
+<li><a href="minecraft-arch-generator.html">Arch generator</a> for curved openings</li>
+</ul>
+<h2>Frequently Asked Questions</h2>
+<h3>What is a circle generator?</h3>
+<p>It is a tool that turns a size into a circle. This one draws the circle on a grid so you can copy it cell by cell.</p>
+<h3>How do I make a perfect circle on graph paper?</h3>
+<p>Pick an odd width. Mark the center cell. Copy one quarter from the generator. Mirror it to the other three quarters.</p>
+<h3>What is the best circle maker for Minecraft?</h3>
+<p>Use the <a href="../index.html">Minecraft circle generator</a>. It shows block counts and stacks of 64 and the row list.</p>
+<h3>Can I make a circle template to print?</h3>
+<p>Yes. Download the grid image and print it.</p>
+<h3>Why does my grid circle look square?</h3>
+<p>It is probably too small. Under 9 cells there are not enough steps to show a curve. Try 15 or more.</p>
+<h3>Can the circle tool make ovals?</h3>
+<p>Yes. Use the <a href="minecraft-oval-generator.html">oval generator</a> and set a different width and height.</p>
+<h3>How do I find the area of a circle?</h3>
+<p>Multiply π by the radius squared. A circle with radius 10 has an area of about 314.16.</p>
+      <p><a href="../index.html">Open the circle generator →</a></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
+  </footer>
+
+  <script src="../js/shapes.js"></script>
+  <script src="../js/export.js"></script>
+  <script src="../js/generator.js"></script>
+  <script src="../js/blockart.js"></script>
+  <script src="../js/nav.js"></script>
+  <script src="../js/cursor.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>render</title>
+<style>body{margin:0;background:#20251e} .host{width:1200px} figure{margin:0}</style></head>
+<body>
+<div id="host" class="host"></div>
+<pre id="out"></pre>
+<script>window.history.replaceState(null, '', location.pathname + '?static=1');</script>
+<script src="../js/shapes.js"></script>
+<script>
+  // Renders every scene in static mode and writes PNG data URLs as JSON into #out.
+  window.addEventListener('DOMContentLoaded', () => {});
+</script>
+<script src="../js/blockart.js"></script>
+<script>
+  const out = {}, host = document.getElementById('host');
+  Object.keys(BlockArt.SCENES).forEach((id) => {
+    const f = document.createElement('figure');
+    f.className = 'blockart'; f.dataset.scene = id;
+    const st = document.createElement('div'); st.className = 'blockart-stage'; f.append(st);
+    host.innerHTML = ''; host.append(f);
+    BlockArt.mount(f);
+    out[id] = f.querySelector('canvas').toDataURL('image/png');
+  });
+  document.getElementById('out').textContent = JSON.stringify(out);
+</script>
+</body>
+</html>

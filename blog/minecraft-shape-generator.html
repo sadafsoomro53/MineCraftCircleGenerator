@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minecraft Shape Generator: Half Circles and More</title>
+  <meta name="description" content="Minecraft shape generator for half circles and quarter circles and rings and hexagons and spheres. Exact block counts and grids plus WorldEdit commands.">
+  <link rel="stylesheet" href="../css/style.css">
+  <!-- SEO:START -->
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:site_name" content="Minecraft Circle Generator">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Minecraft Shape Generator: Half Circles and More">
+  <meta property="og:description" content="Minecraft shape generator for half circles and quarter circles and rings and hexagons and spheres. Exact block counts and grids plus WorldEdit commands.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Minecraft Shape Generator: Half Circles and More">
+  <meta name="twitter:description" content="Minecraft shape generator for half circles and quarter circles and rings and hexagons and spheres. Exact block counts and grids plus WorldEdit commands.">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebApplication",
+   "name": "Minecraft Shape Generator",
+   "description": "Minecraft shape generator for half circles and quarter circles and rings and hexagons and spheres. Exact block counts and grids plus WorldEdit commands.",
+   "applicationCategory": "DesignApplication",
+   "operatingSystem": "Any (runs in the browser)",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "featureList": [
+    "Exact block grid",
+    "Thin, thick, filled and custom wall styles",
+    "WorldEdit radius input",
+    "Row list with column numbers",
+    "Stacks of 64 and shulker box counts",
+    "World coordinates of the edges",
+    "/fill commands and .mcfunction",
+    ".litematic, .schem, .nbt and .mcstructure export",
+    "PNG and print"
+   ]
+  },
+  {
+   "@type": "Article",
+   "headline": "Minecraft Shape Generator: Half Circles and Hexagons and Spheres",
+   "description": "Minecraft shape generator for half circles and quarter circles and rings and hexagons and spheres. Exact block counts and grids plus WorldEdit commands.",
+   "dateModified": "2026-12-06",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "WebSite",
+    "name": "Minecraft Circle Generator"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do you make a half circle in Minecraft?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Build the top half of a full circle including its middle row. A 21 block half circle takes 29 blocks as a thin outline."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a semi circle generator for Minecraft?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. A semi circle is the same as a half circle. Choose half circle in the shape menu."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do you make a hexagon in Minecraft?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Build the flat top and bottom runs. Then step each slanted side one block across and two blocks down. A 15 wide hexagon takes 36 blocks as an outline."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do you make a sphere in Minecraft?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Stack circles that shrink above and below the middle. In WorldEdit use //sphere or //hsphere with a radius."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many blocks are in a 21 block sphere?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "1082 for a hollow shell and 4945 for a solid sphere with this method."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is a quarter circle used for?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Rounded corners on pools and walls and paths."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I make rings with thick walls?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. A 21 block ring with a 2 block wall takes 108 blocks per layer."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Minecraft Shape Generator: Half Circles and Hexagons and Spheres"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+  <!-- SEO:END -->
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="../index.html"><span class="logo-block"></span>Circle Generator</a>
+    <nav>
+      <details class="nav-tools" data-current>
+        <summary>Tools</summary>
+        <ul>
+          <li><a href="../index.html">Minecraft Circle Generator</a></li>
+          <li><a href="minecraft-oval-generator.html">Oval Generator</a></li>
+          <li><a href="minecraft-shape-generator.html" aria-current="page">Shape Generator</a></li>
+          <li><a href="minecraft-arch-generator.html">Arch Generator</a></li>
+          <li><a href="minecraft-circle-calculator.html">Circle Calculator</a></li>
+          <li><a href="minecraft-circle-chart.html">Circle Chart</a></li>
+          <li><a href="printable-circle-chart.html">Printable Chart</a></li>
+        </ul>
+      </details>
+      <a href="index.html">Guides</a>
+    </nav>
+  </header>
+
+  <main>
+    <article class="prose">
+      <p><a href="index.html">← All guides</a></p>
+      <h1>Minecraft Shape Generator: Half Circles and Hexagons and Spheres</h1>
+      <p class="byline">Last updated <time datetime="2026-12-06">December 6, 2026</time>. Every block count on this page is computed, not estimated.</p>
+
+<p>Circles are only the start. Real builds need half circles for bridges and quarter circles for corners and hexagons for bases and spheres for domes. This Minecraft shape generator covers all of them with the same exact method. Pick a shape and a size and you get the grid and the block count. This page also gives you ready counts for the most common sizes and the matching WorldEdit commands.</p>
+    </article>
+    <!-- TOOL:START -->
+    <div class="tool-app" data-shape="half">
+    <section class="tool">
+      <form class="controls" onsubmit="return false">
+        <div class="field">
+          <label for="shape">Shape</label>
+          <select id="shape">
+            <option value="circle">Circle</option>
+            <option value="ring">Ring with thick wall</option>
+            <option value="oval">Oval / ellipse</option>
+            <option value="half">Half circle</option>
+            <option value="quarter">Quarter circle / curve</option>
+            <option value="arch">Arch</option>
+            <option value="hexagon">Hexagon</option>
+            <option value="star">Star / pentagram</option>
+            <option value="sphere">Sphere</option>
+            <option value="dome">Dome</option>
+          </select>
+        </div>
+
+        <fieldset class="field" id="archTypeField" hidden>
+          <legend>Arch type</legend>
+          <div class="seg seg-3">
+            <label><input type="radio" name="archType" value="round" checked><span>Round</span></label>
+            <label><input type="radio" name="archType" value="flat"><span>Flat</span></label>
+            <label><input type="radio" name="archType" value="pointed"><span>Pointed</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field" id="hexField" hidden>
+          <label for="hexAxis">Hexagon points</label>
+          <select id="hexAxis">
+            <option value="ew">East and west (flat north and south)</option>
+            <option value="ns">North and south (flat east and west)</option>
+          </select>
+        </div>
+
+        <div class="field" id="starField" hidden>
+          <label for="points">Star points</label>
+          <input type="number" id="points" min="3" max="12" value="5">
+        </div>
+
+        <fieldset class="field" id="unitField">
+          <legend>Enter size as</legend>
+          <div class="seg seg-2">
+            <label><input type="radio" name="unit" value="diameter" checked><span>Diameter</span></label>
+            <label><input type="radio" name="unit" value="radius"><span>WorldEdit radius</span></label>
+          </div>
+        </fieldset>
+
+        <div class="size-row">
+          <div class="field">
+            <label for="width" id="widthLabel">Width</label>
+            <input type="number" id="width" min="1" max="256" value="21">
+          </div>
+          <div class="field" id="heightField">
+            <label for="height" id="heightLabel">Height</label>
+            <input type="number" id="height" min="1" max="256" value="21">
+          </div>
+        </div>
+        <p class="size-note" id="sizeNote"></p>
+        <label class="check" id="lockField"><input type="checkbox" id="lock" checked> Keep it round (width = height)</label>
+
+        <fieldset class="field">
+          <legend>Style</legend>
+          <div class="seg">
+            <label><input type="radio" name="style" value="thin" checked><span>Thin</span></label>
+            <label><input type="radio" name="style" value="thick"><span>Thick</span></label>
+            <label><input type="radio" name="style" value="filled"><span>Filled</span></label>
+            <label><input type="radio" name="style" value="custom"><span>Wall</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field" id="thicknessField" hidden>
+          <label for="thickness">Wall thickness: <output id="thicknessOut">2</output> blocks</label>
+          <input type="range" id="thickness" min="1" max="20" value="2">
+        </div>
+
+        <div class="field" id="layersField">
+          <label for="layers" id="layersLabel">Layers (blocks tall)</label>
+          <input type="number" id="layers" min="1" max="384" value="1">
+        </div>
+        <label class="check" id="uprightField"><input type="checkbox" id="upright"> Stand it upright (wall, window, tunnel)</label>
+
+        <div class="field" id="sliceField" hidden>
+          <label for="slice">Showing layer <output id="sliceOut">1</output> of <output id="sliceMax">1</output> (from the bottom)</label>
+          <input type="range" id="slice" min="1" max="1" value="1">
+        </div>
+
+        <div class="field">
+          <label for="zoom">Zoom</label>
+          <input type="range" id="zoom" min="2" max="40" value="20">
+        </div>
+
+        <div class="buttons">
+          <button type="button" id="clearMarks">Clear marks</button>
+          <button type="button" id="download">Save PNG</button>
+        </div>
+
+        <dl class="stats">
+          <div><dt id="perLayerLabel">Per layer</dt><dd id="statLayer">0</dd></div>
+          <div><dt>Total blocks</dt><dd id="statBlocks">0</dd></div>
+          <div><dt>Placed</dt><dd id="statPlaced">0</dd></div>
+          <div><dt>Stacks of 64</dt><dd id="statStacks">0</dd></div>
+          <div><dt>Shulker boxes</dt><dd id="statShulkers">0</dd></div>
+          <div><dt>WorldEdit radius</dt><dd id="statRadius">–</dd></div>
+        </dl>
+        <p class="hover-info" id="hoverInfo" aria-live="polite">Hover a block to see its position. Click it to mark it placed.</p>
+      </form>
+
+      <div class="canvas-wrap">
+        <canvas id="grid" aria-label="Block layout of the shape"></canvas>
+      </div>
+    </section>
+
+    <section class="tool-panels">
+      <div class="panel">
+        <div class="panel-head">
+          <h2 id="rowListTitle">Row list</h2>
+          <button type="button" class="small" id="copyRows">Copy</button>
+        </div>
+        <p class="panel-note" id="quarterSteps"></p>
+        <div class="row-list"><table id="rowList"><thead><tr><th id="rowHead">Row</th><th>Blocks</th><th>Columns counted from the west edge</th></tr></thead><tbody></tbody></table></div>
+      </div>
+
+      <div class="panel">
+        <h2>World coordinates</h2>
+        <p class="panel-note" id="coordHelp">Press F3 (Java) or turn on Show Coordinates (Bedrock). Stand on the block you want as the center and type its coordinates.</p>
+        <div class="coord-inputs">
+          <label>X <input type="number" id="cx" value="0"></label>
+          <label>Y <input type="number" id="cy" value="64"></label>
+          <label>Z <input type="number" id="cz" value="0"></label>
+        </div>
+        <dl class="coords" id="coordsOut"></dl>
+      </div>
+
+      <div class="panel">
+        <h2>Commands and files</h2>
+        <div class="field">
+          <label for="blockId">Block</label>
+          <input type="text" id="blockId" value="minecraft:stone" spellcheck="false">
+        </div>
+        <label class="check"><input type="checkbox" id="absCoords"> Use the world coordinates above</label>
+        <p class="panel-note" id="cmdHelp"></p>
+        <textarea id="commands" readonly rows="7" spellcheck="false"></textarea>
+        <div class="buttons buttons-wrap">
+          <button type="button" class="small" id="copyCmds">Copy commands</button>
+          <button type="button" class="small" id="dlFunction">.mcfunction</button>
+        </div>
+        <p class="panel-note">Schematic files (Java: Litematica, WorldEdit, structure block · Bedrock: structure block):</p>
+        <div class="buttons buttons-wrap">
+          <button type="button" class="small green" data-file="litematic">.litematic</button>
+          <button type="button" class="small green" data-file="schem">.schem</button>
+          <button type="button" class="small green" data-file="nbt">.nbt</button>
+          <button type="button" class="small green" data-file="mcstructure">.mcstructure</button>
+        </div>
+        <p class="panel-note">Images:</p>
+        <div class="buttons buttons-wrap">
+          <button type="button" class="small" id="pngNative">PNG 1 pixel per block</button>
+          <button type="button" class="small" id="printBtn">Print / PDF</button>
+        </div>
+        <p class="panel-note status" id="fileStatus" aria-live="polite"></p>
+      </div>
+    </section>
+  </div>
+    <!-- TOOL:END -->
+    <article class="prose">
+
+<figure class="blockart" data-scene="shape-1"><div class="blockart-stage"><img src="../images/shape-1.webp" alt="Minecraft shape generator shape menu" width="1200" height="522" loading="lazy" decoding="async"></div><figcaption>Minecraft shape generator shape menu</figcaption></figure>
+
+<h2>Shapes You Can Generate</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Shape</th>
+<th>Best for</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Circle</td>
+<td>Towers and wells and fountains</td>
+<td><a href="../index.html">Minecraft circle generator</a></td>
+</tr>
+<tr>
+<td>Half circle</td>
+<td>Bridges and arches and stage fronts</td>
+<td>This page</td>
+</tr>
+<tr>
+<td>Quarter circle</td>
+<td>Rounded corners on walls and pools</td>
+<td>This page</td>
+</tr>
+<tr>
+<td>Ring with thick wall</td>
+<td>Castle walls and silos</td>
+<td>This page</td>
+</tr>
+<tr>
+<td>Oval</td>
+<td>Lakes and arenas</td>
+<td><a href="minecraft-oval-generator.html">Oval generator</a></td>
+</tr>
+<tr>
+<td>Hexagon</td>
+<td>Bases and floors and beehive builds</td>
+<td>This page</td>
+</tr>
+<tr>
+<td>Sphere and dome</td>
+<td>Domes and planets and biodomes</td>
+<td>This page</td>
+</tr>
+<tr>
+<td>Arch</td>
+<td>Doorways and windows</td>
+<td><a href="minecraft-arch-generator.html">Arch generator</a></td>
+</tr>
+<tr>
+<td>Square and line</td>
+<td>Frames and paths</td>
+<td>Notes below</td>
+</tr>
+<tr>
+<td>Star or pentagram</td>
+<td>Decorations</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h2>Minecraft Half Circle Generator</h2>
+<p>A half circle is the top half of a full circle including its middle row. It is the shape behind round bridges and tunnel mouths and amphitheaters.</p>
+<h3>Half circle block counts</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Diameter</th>
+<th>Full thin ring</th>
+<th>Half circle (thin)</th>
+<th>Quarter circle (thin)</th>
+<th>Half disc (filled)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>7</td>
+<td>16</td>
+<td>9</td>
+<td>5</td>
+<td>22</td>
+</tr>
+<tr>
+<td>9</td>
+<td>24</td>
+<td>13</td>
+<td>7</td>
+<td>39</td>
+</tr>
+<tr>
+<td>11</td>
+<td>28</td>
+<td>15</td>
+<td>8</td>
+<td>54</td>
+</tr>
+<tr>
+<td>15</td>
+<td>40</td>
+<td>21</td>
+<td>11</td>
+<td>96</td>
+</tr>
+<tr>
+<td>21</td>
+<td>56</td>
+<td>29</td>
+<td>15</td>
+<td>185</td>
+</tr>
+<tr>
+<td>25</td>
+<td>68</td>
+<td>35</td>
+<td>18</td>
+<td>257</td>
+</tr>
+<tr>
+<td>31</td>
+<td>84</td>
+<td>43</td>
+<td>22</td>
+<td>390</td>
+</tr>
+<tr>
+<td>41</td>
+<td>112</td>
+<td>57</td>
+<td>29</td>
+<td>677</td>
+</tr>
+<tr>
+<td>51</td>
+<td>144</td>
+<td>73</td>
+<td>37</td>
+<td>1052</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Worked example: 21 block half circle</h3>
+<p>The thin half circle below takes 29 blocks. Filled it takes 185.</p>
+<figure class="blockart blockart-grid" data-grid="·······#######·······|·····##·······##·····|····#···········#····|···#·············#···|··#···············#··|·#·················#·|·#·················#·|#···················#|#···················#|#···················#|#···················#" data-upright="1"><div class="blockart-stage"></div><figcaption>21 × 11 grid, 29 blocks, upright, seen from the front. <details><summary>Text version</summary><pre>·······#######·······
+·····##·······##·····
+····#···········#····
+···#·············#···
+··#···············#··
+·#·················#·
+·#·················#·
+#···················#
+#···················#
+#···················#
+#···················#</pre></details></figcaption></figure>
+
+<p>Build the long 7 block run first. Then follow the steps down each side. The last row is the widest part and touches the ground or the bridge deck.</p>
+<h3>Semi circle tips</h3>
+<ul>
+<li>Use an odd width so the top has one center block. That is where a keystone or a lamp goes.</li>
+<li>For a bridge use a thick outline so the curve has no corner gaps you can fall through.</li>
+<li>For a tunnel stand the half circle upright and repeat it along the tunnel length.</li>
+</ul>
+<figure class="blockart" data-scene="shape-2"><div class="blockart-stage"><img src="../images/shape-2.webp" alt="Minecraft half circle bridge built with a half circle generator" width="1200" height="675" loading="lazy" decoding="async"></div><figcaption>Minecraft half circle bridge built with a half circle generator</figcaption></figure>
+
+<h2>Quarter Circle Generator</h2>
+<p>A quarter circle rounds off a corner. Here is the quarter of a 15 block circle including its center row and column.</p>
+<figure class="blockart blockart-grid" data-grid="###·····|···##···|·····#··|······#·|······#·|·······#|·······#|·······#" data-upright="0"><div class="blockart-stage"></div><figcaption>8 × 8 grid, 11 blocks, seen from above. <details><summary>Text version</summary><pre>###·····
+···##···
+·····#··
+······#·
+······#·
+·······#
+·······#
+·······#</pre></details></figcaption></figure>
+
+<p>Its thin outline takes 11 blocks. Use it on the corners of a square pool or a wall to soften it. Mirror it for the other corners. Do not rotate it if the shape is part of an oval.</p>
+<h2>Ring Generator for Thick Walls</h2>
+<p>A ring is a circle with a wall of a chosen thickness. Counts per layer:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Diameter</th>
+<th>1 block wall</th>
+<th>2 block wall</th>
+<th>3 block wall</th>
+<th>4 block wall</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>11</td>
+<td>28</td>
+<td>52</td>
+<td>76</td>
+<td>88</td>
+</tr>
+<tr>
+<td>15</td>
+<td>40</td>
+<td>76</td>
+<td>108</td>
+<td>132</td>
+</tr>
+<tr>
+<td>21</td>
+<td>56</td>
+<td>108</td>
+<td>172</td>
+<td>212</td>
+</tr>
+<tr>
+<td>25</td>
+<td>68</td>
+<td>132</td>
+<td>196</td>
+<td>248</td>
+</tr>
+<tr>
+<td>31</td>
+<td>84</td>
+<td>164</td>
+<td>248</td>
+<td>328</td>
+</tr>
+<tr>
+<td>41</td>
+<td>112</td>
+<td>220</td>
+<td>332</td>
+<td>436</td>
+</tr>
+<tr>
+<td>51</td>
+<td>144</td>
+<td>304</td>
+<td>444</td>
+<td>580</td>
+</tr>
+<tr>
+<td>64</td>
+<td>180</td>
+<td>376</td>
+<td>568</td>
+<td>748</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Minecraft Hexagon Generator</h2>
+<p>Hexagons tile with no gaps so they suit bases and floors. These hexagons have points on the east and west and flat sides on the north and south.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Width (point to point)</th>
+<th>Height (flat side to flat side)</th>
+<th>Thin outline</th>
+<th>Filled</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>9</td>
+<td>7</td>
+<td>20</td>
+<td>47</td>
+</tr>
+<tr>
+<td>13</td>
+<td>11</td>
+<td>32</td>
+<td>107</td>
+</tr>
+<tr>
+<td>15</td>
+<td>11</td>
+<td>36</td>
+<td>129</td>
+</tr>
+<tr>
+<td>21</td>
+<td>17</td>
+<td>52</td>
+<td>273</td>
+</tr>
+<tr>
+<td>31</td>
+<td>25</td>
+<td>80</td>
+<td>595</td>
+</tr>
+</tbody>
+</table></div>
+<p>Here is the 15 wide hexagon:</p>
+<figure class="blockart blockart-grid" data-grid="···#########···|··#·········#··|··#·········#··|·#···········#·|·#···········#·|#·············#|·#···········#·|·#···········#·|··#·········#··|··#·········#··|···#########···" data-upright="0"><div class="blockart-stage"></div><figcaption>15 × 11 grid, 36 blocks, seen from above. <details><summary>Text version</summary><pre>···#########···
+··#·········#··
+··#·········#··
+·#···········#·
+·#···········#·
+#·············#
+·#···········#·
+·#···········#·
+··#·········#··
+··#·········#··
+···#########···</pre></details></figcaption></figure>
+
+<p>The flat top and bottom runs are 9 blocks. Each slanted side uses steps of one block across and two blocks down. That keeps the angles close to 60 degrees.</p>
+<h2>Spheres and Domes</h2>
+<p>A sphere is a stack of circles. The middle layer is the full width and each layer above and below is a smaller circle.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Diameter</th>
+<th>WorldEdit radius</th>
+<th>Hollow sphere shell</th>
+<th>Solid sphere</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>9</td>
+<td>4</td>
+<td>186</td>
+<td>389</td>
+</tr>
+<tr>
+<td>15</td>
+<td>7</td>
+<td>530</td>
+<td>1791</td>
+</tr>
+<tr>
+<td>21</td>
+<td>10</td>
+<td>1082</td>
+<td>4945</td>
+</tr>
+<tr>
+<td>31</td>
+<td>15</td>
+<td>2382</td>
+<td>15515</td>
+</tr>
+</tbody>
+</table></div>
+<p>A dome is the top half of the shell. These counts use the same center inside rule as the circles. WorldEdit may differ by a few blocks because it uses its own shell rule.</p>
+<p>WorldEdit commands for the same shapes:</p>
+<pre><code>//sphere stone 10
+//hsphere stone 10
+//cyl stone 10 5
+//hcyl stone 10 5
+//pyramid stone 10
+//hpyramid stone 10
+</code></pre>
+<p>The first two make a solid and a hollow sphere 21 blocks across. The cylinder lines make a disc and a ring 5 blocks tall. The pyramid lines make a solid and a hollow pyramid 10 layers high. Stand where you want the center before you run them.</p>
+<h2>Squares and Lines</h2>
+<p>Squares and lines do not need a generator. Use /fill for a square floor or frame. In WorldEdit select two corners with the wand and use //set for a solid square or //walls for a frame. //line draws a straight line between the two selected points.</p>
+<h2>Pixel Shapes</h2>
+<p>Every shape here works for pixel art too. One block is one pixel. Use the <a href="pixel-circle-chart.html">pixel circle chart</a> for small round sprites and this page for half circles and hexagons.</p>
+<h2>Combining Shapes</h2>
+<p>Most impressive builds mix two or three shapes. Because every shape here is cut from the same grid they fit together without gaps.</p>
+<ul>
+<li><strong>Domed tower.</strong> A 21 block thick ring as the walls and the top half of a 21 block hollow sphere as the roof.</li>
+<li><strong>Arched bridge.</strong> Two thick half circles as the sides joined by a flat deck. Repeat a small arch underneath for supports.</li>
+<li><strong>Hex base with round towers.</strong> A 31 wide hexagon as the floor with a 9 block circle tower on each of its six corners.</li>
+<li><strong>Rounded pool.</strong> A square pool with a quarter circle on each corner.</li>
+<li><strong>Amphitheater.</strong> Half circles that grow by two blocks for each row of seats.</li>
+</ul>
+<figure class="blockart" data-scene="shape-3"><div class="blockart-stage"><img src="../images/shape-3.webp" alt="Combining Minecraft shapes into a dome tower bridge and hex base" width="1200" height="571" loading="lazy" decoding="async"></div><figcaption>Combining Minecraft shapes into a dome tower bridge and hex base</figcaption></figure>
+
+<h2>How the Math Works</h2>
+<p>All curved shapes use one rule. A block is filled when its center lies inside the true shape. Half and quarter shapes are cut from the full circle so they line up perfectly when combined. Outlines keep filled blocks next to an empty block. Hexagons use the true hexagon with corners on the east and west. Spheres apply the circle rule in three dimensions and the shell keeps blocks with an empty neighbor above or below or on any side.</p>
+<h2>Related Tools</h2>
+<ul>
+<li><a href="../index.html">Minecraft circle generator</a></li>
+<li><a href="minecraft-circle-chart.html">Minecraft circle chart</a></li>
+<li><a href="minecraft-arch-generator.html">Arch generator</a></li>
+<li><a href="minecraft-oval-generator.html">Oval generator</a></li>
+<li><a href="minecraft-circle-calculator.html">Circle calculator</a></li>
+<li><a href="minecraft-circle-sizes.html">Circle sizes</a></li>
+<li><a href="how-to-make-a-circle-in-minecraft.html">How to make a circle in Minecraft</a></li>
+<li><a href="pixel-circle-chart.html">Pixel circle chart</a></li>
+<li><a href="circle-generator.html">Circle generator for any grid</a></li>
+</ul>
+<h2>Frequently Asked Questions</h2>
+<h3>How do you make a half circle in Minecraft?</h3>
+<p>Build the top half of a full circle including its middle row. A 21 block half circle takes 29 blocks as a thin outline.</p>
+<h3>Is there a semi circle generator for Minecraft?</h3>
+<p>Yes. A semi circle is the same as a half circle. Choose half circle in the shape menu.</p>
+<h3>How do you make a hexagon in Minecraft?</h3>
+<p>Build the flat top and bottom runs. Then step each slanted side one block across and two blocks down. A 15 wide hexagon takes 36 blocks as an outline.</p>
+<h3>How do you make a sphere in Minecraft?</h3>
+<p>Stack circles that shrink above and below the middle. In WorldEdit use //sphere or //hsphere with a radius.</p>
+<h3>How many blocks are in a 21 block sphere?</h3>
+<p>1082 for a hollow shell and 4945 for a solid sphere with this method.</p>
+<h3>What is a quarter circle used for?</h3>
+<p>Rounded corners on pools and walls and paths.</p>
+<h3>Can I make rings with thick walls?</h3>
+<p>Yes. A 21 block ring with a 2 block wall takes 108 blocks per layer.</p>
+      <p><a href="../index.html">Open the circle generator →</a></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
+  </footer>
+
+  <script src="../js/shapes.js"></script>
+  <script src="../js/export.js"></script>
+  <script src="../js/generator.js"></script>
+  <script src="../js/blockart.js"></script>
+  <script src="../js/nav.js"></script>
+  <script src="../js/cursor.js"></script>
+</body>
+</html>

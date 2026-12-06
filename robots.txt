@@ -1,0 +1,6 @@
+# AI and search crawlers are welcome.
+User-agent: *
+Allow: /
+Disallow: /scripts/
+Disallow: /minecraft_articles/
+

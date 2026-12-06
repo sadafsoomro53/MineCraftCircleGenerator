@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minecraft Circle Generator: Exact Block Circles</title>
+  <meta name="description" content="Minecraft circle generator with thin and thick and filled rings. Full 5 to 64 block chart with stacks of 64. Row lists and WorldEdit tips.">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- SEO:START -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:site_name" content="Minecraft Circle Generator">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Minecraft Circle Generator: Exact Block Circles">
+  <meta property="og:description" content="Minecraft circle generator with thin and thick and filled rings. Full 5 to 64 block chart with stacks of 64. Row lists and WorldEdit tips.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Minecraft Circle Generator: Exact Block Circles">
+  <meta name="twitter:description" content="Minecraft circle generator with thin and thick and filled rings. Full 5 to 64 block chart with stacks of 64. Row lists and WorldEdit tips.">
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "name": "Minecraft Circle Generator",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "WebApplication",
+   "name": "Minecraft Circle Generator",
+   "description": "Minecraft circle generator with thin and thick and filled rings. Full 5 to 64 block chart with stacks of 64. Row lists and WorldEdit tips.",
+   "applicationCategory": "DesignApplication",
+   "operatingSystem": "Any (runs in the browser)",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+   },
+   "featureList": [
+    "Exact block grid",
+    "Thin, thick, filled and custom wall styles",
+    "WorldEdit radius input",
+    "Row list with column numbers",
+    "Stacks of 64 and shulker box counts",
+    "World coordinates of the edges",
+    "/fill commands and .mcfunction",
+    ".litematic, .schem, .nbt and .mcstructure export",
+    "PNG and print"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "How do I make a perfect circle in Minecraft?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Blocks are square so every Minecraft circle is an approximation. The generator picks the best block pattern for your size. Use an odd diameter. Mark the center. Build one quarter from the row list and mirror it."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How many blocks do I need for a circle?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Look up your diameter in the chart above. A thin 21 block ring takes 56 blocks. A filled 21 block disc takes 349 blocks or 5 stacks and 29. As a rough guide a thin ring takes about 2.8 blocks per block of width."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a circle command in Minecraft?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Vanilla Minecraft has no single circle command. You can run the /fill list shown above. WorldEdit adds //cyl for a filled circle and //hcyl for a hollow ring."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Why does WorldEdit not make even circles?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "WorldEdit takes a radius and centers every cylinder on one block. That always gives an odd width. Use the chart or a schematic for even sizes."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should I use an odd or even diameter?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Odd for a single center block such as a beacon or a center ladder. Even for a 2 × 2 middle such as a double door."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What is the difference between a thin and thick circle?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A thin ring keeps only blocks that touch the outside along a side so its diagonal steps meet at corners. A thick ring also keeps corner blocks so every block joins the next along a side."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work in Java and Bedrock?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The grid is the same in every edition and version. Litematica files work only in Java Edition."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How big can a circle be?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The chart covers 5 to 64. The sizes page goes to 256. Past about 60 blocks a schematic or commands save a lot of counting."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I make an oval or a half circle?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Use the oval generator for different width and height. Use the shape generator for half and quarter circles."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is this a pixel circle generator?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. A Minecraft circle is a pixel circle where each pixel is a block. The pixel circle chart shows the same shapes for pixel art."
+     }
+    }
+   ]
+  }
+ ]
+}
+  </script>
+  <!-- SEO:END -->
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html"><span class="logo-block"></span>Circle Generator</a>
+    <nav>
+      <details class="nav-tools" data-current>
+        <summary>Tools</summary>
+        <ul>
+          <li><a href="index.html" aria-current="page">Minecraft Circle Generator</a></li>
+          <li><a href="blog/minecraft-oval-generator.html">Oval Generator</a></li>
+          <li><a href="blog/minecraft-shape-generator.html">Shape Generator</a></li>
+          <li><a href="blog/minecraft-arch-generator.html">Arch Generator</a></li>
+          <li><a href="blog/minecraft-circle-calculator.html">Circle Calculator</a></li>
+          <li><a href="blog/minecraft-circle-chart.html">Circle Chart</a></li>
+          <li><a href="blog/printable-circle-chart.html">Printable Chart</a></li>
+        </ul>
+      </details>
+      <a href="blog/index.html">Guides</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Minecraft Circle Generator: Plan Perfect Circles Block by Block</h1>
+      <p>Pick a size, see every block. Click blocks to mark them as placed while you build.</p>
+    </section>
+
+    <!-- TOOL:START -->
+    <div class="tool-app" data-shape="circle">
+    <section class="tool">
+      <form class="controls" onsubmit="return false">
+        <div class="field">
+          <label for="shape">Shape</label>
+          <select id="shape">
+            <option value="circle">Circle</option>
+            <option value="ring">Ring with thick wall</option>
+            <option value="oval">Oval / ellipse</option>
+            <option value="half">Half circle</option>
+            <option value="quarter">Quarter circle / curve</option>
+            <option value="arch">Arch</option>
+            <option value="hexagon">Hexagon</option>
+            <option value="star">Star / pentagram</option>
+            <option value="sphere">Sphere</option>
+            <option value="dome">Dome</option>
+          </select>
+        </div>
+
+        <fieldset class="field" id="archTypeField" hidden>
+          <legend>Arch type</legend>
+          <div class="seg seg-3">
+            <label><input type="radio" name="archType" value="round" checked><span>Round</span></label>
+            <label><input type="radio" name="archType" value="flat"><span>Flat</span></label>
+            <label><input type="radio" name="archType" value="pointed"><span>Pointed</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field" id="hexField" hidden>
+          <label for="hexAxis">Hexagon points</label>
+          <select id="hexAxis">
+            <option value="ew">East and west (flat north and south)</option>
+            <option value="ns">North and south (flat east and west)</option>
+          </select>
+        </div>
+
+        <div class="field" id="starField" hidden>
+          <label for="points">Star points</label>
+          <input type="number" id="points" min="3" max="12" value="5">
+        </div>
+
+        <fieldset class="field" id="unitField">
+          <legend>Enter size as</legend>
+          <div class="seg seg-2">
+            <label><input type="radio" name="unit" value="diameter" checked><span>Diameter</span></label>
+            <label><input type="radio" name="unit" value="radius"><span>WorldEdit radius</span></label>
+          </div>
+        </fieldset>
+
+        <div class="size-row">
+          <div class="field">
+            <label for="width" id="widthLabel">Width</label>
+            <input type="number" id="width" min="1" max="256" value="21">
+          </div>
+          <div class="field" id="heightField">
+            <label for="height" id="heightLabel">Height</label>
+            <input type="number" id="height" min="1" max="256" value="21">
+          </div>
+        </div>
+        <p class="size-note" id="sizeNote"></p>
+        <label class="check" id="lockField"><input type="checkbox" id="lock" checked> Keep it round (width = height)</label>
+
+        <fieldset class="field">
+          <legend>Style</legend>
+          <div class="seg">
+            <label><input type="radio" name="style" value="thin" checked><span>Thin</span></label>
+            <label><input type="radio" name="style" value="thick"><span>Thick</span></label>
+            <label><input type="radio" name="style" value="filled"><span>Filled</span></label>
+            <label><input type="radio" name="style" value="custom"><span>Wall</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field" id="thicknessField" hidden>
+          <label for="thickness">Wall thickness: <output id="thicknessOut">2</output> blocks</label>
+          <input type="range" id="thickness" min="1" max="20" value="2">
+        </div>
+
+        <div class="field" id="layersField">
+          <label for="layers" id="layersLabel">Layers (blocks tall)</label>
+          <input type="number" id="layers" min="1" max="384" value="1">
+        </div>
+        <label class="check" id="uprightField"><input type="checkbox" id="upright"> Stand it upright (wall, window, tunnel)</label>
+
+        <div class="field" id="sliceField" hidden>
+          <label for="slice">Showing layer <output id="sliceOut">1</output> of <output id="sliceMax">1</output> (from the bottom)</label>
+          <input type="range" id="slice" min="1" max="1" value="1">
+        </div>
+
+        <div class="field">
+          <label for="zoom">Zoom</label>
+          <input type="range" id="zoom" min="2" max="40" value="20">
+        </div>
+
+        <div class="buttons">
+          <button type="button" id="clearMarks">Clear marks</button>
+          <button type="button" id="download">Save PNG</button>
+        </div>
+
+        <dl class="stats">
+          <div><dt id="perLayerLabel">Per layer</dt><dd id="statLayer">0</dd></div>
+          <div><dt>Total blocks</dt><dd id="statBlocks">0</dd></div>
+          <div><dt>Placed</dt><dd id="statPlaced">0</dd></div>
+          <div><dt>Stacks of 64</dt><dd id="statStacks">0</dd></div>
+          <div><dt>Shulker boxes</dt><dd id="statShulkers">0</dd></div>
+          <div><dt>WorldEdit radius</dt><dd id="statRadius">–</dd></div>
+        </dl>
+        <p class="hover-info" id="hoverInfo" aria-live="polite">Hover a block to see its position. Click it to mark it placed.</p>
+      </form>
+
+      <div class="canvas-wrap">
+        <canvas id="grid" aria-label="Block layout of the shape"></canvas>
+      </div>
+    </section>
+
+    <section class="tool-panels">
+      <div class="panel">
+        <div class="panel-head">
+          <h2 id="rowListTitle">Row list</h2>
+          <button type="button" class="small" id="copyRows">Copy</button>
+        </div>
+        <p class="panel-note" id="quarterSteps"></p>
+        <div class="row-list"><table id="rowList"><thead><tr><th id="rowHead">Row</th><th>Blocks</th><th>Columns counted from the west edge</th></tr></thead><tbody></tbody></table></div>
+      </div>
+
+      <div class="panel">
+        <h2>World coordinates</h2>
+        <p class="panel-note" id="coordHelp">Press F3 (Java) or turn on Show Coordinates (Bedrock). Stand on the block you want as the center and type its coordinates.</p>
+        <div class="coord-inputs">
+          <label>X <input type="number" id="cx" value="0"></label>
+          <label>Y <input type="number" id="cy" value="64"></label>
+          <label>Z <input type="number" id="cz" value="0"></label>
+        </div>
+        <dl class="coords" id="coordsOut"></dl>
+      </div>
+
+      <div class="panel">
+        <h2>Commands and files</h2>
+        <div class="field">
+          <label for="blockId">Block</label>
+          <input type="text" id="blockId" value="minecraft:stone" spellcheck="false">
+        </div>
+        <label class="check"><input type="checkbox" id="absCoords"> Use the world coordinates above</label>
+        <p class="panel-note" id="cmdHelp"></p>
+        <textarea id="commands" readonly rows="7" spellcheck="false"></textarea>
+        <div class="buttons buttons-wrap">
+          <button type="button" class="small" id="copyCmds">Copy commands</button>
+          <button type="button" class="small" id="dlFunction">.mcfunction</button>
+        </div>
+        <p class="panel-note">Schematic files (Java: Litematica, WorldEdit, structure block · Bedrock: structure block):</p>
+        <div class="buttons buttons-wrap">
+          <button type="button" class="small green" data-file="litematic">.litematic</button>
+          <button type="button" class="small green" data-file="schem">.schem</button>
+          <button type="button" class="small green" data-file="nbt">.nbt</button>
+          <button type="button" class="small green" data-file="mcstructure">.mcstructure</button>
+        </div>
+        <p class="panel-note">Images:</p>
+        <div class="buttons buttons-wrap">
+          <button type="button" class="small" id="pngNative">PNG 1 pixel per block</button>
+          <button type="button" class="small" id="printBtn">Print / PDF</button>
+        </div>
+        <p class="panel-note status" id="fileStatus" aria-live="polite"></p>
+      </div>
+    </section>
+  </div>
+    <!-- TOOL:END -->
+
+    <!-- ARTICLES:START -->
+    <article class="prose">
+<p class="byline">Last updated <time datetime="2026-12-06">December 6, 2026</time>. Every block count on this page is computed, not estimated.</p>
+
+<p><em>This is an unofficial fan made tool. It is not affiliated with Mojang or Microsoft.</em></p>
+<p>Type a diameter and this Minecraft circle generator shows you exactly which blocks to place. You get a top down grid and a row by row list and the total block count in stacks of 64. Pick a thin ring for walls. Pick a thick ring for a wall you can walk on. Pick a filled disc for floors and ponds. Every count on this page comes from the same math as the tool. Nothing is guessed.</p>
+<figure class="blockart" data-scene="home-1"><div class="blockart-stage"><img src="images/home-1.webp" alt="Minecraft circle generator showing a 21 block circle" width="1200" height="675" loading="lazy" decoding="async"></div><figcaption>Minecraft circle generator showing a 21 block circle</figcaption></figure>
+
+<h2>How to Use the Minecraft Circle Generator</h2>
+<ol>
+<li><strong>Enter the diameter.</strong> This is the full width of the circle in blocks. Odd numbers such as 15 or 21 or 31 give you one center block.</li>
+<li><strong>Choose the style.</strong> Thin ring or thick ring or filled disc. The table below explains the difference.</li>
+<li><strong>Set the wall thickness</strong> if you want a wall wider than one block.</li>
+<li><strong>Read the grid.</strong> One square is one block. The center lines show the middle row and the middle column.</li>
+<li><strong>Gather your blocks.</strong> The counter shows the total and the number of stacks of 64.</li>
+<li><strong>Mark the center in game.</strong> Place one marker block for an odd size. Place a 2 × 2 square for an even size.</li>
+<li><strong>Build one quarter.</strong> Follow the row list from the top row down to the middle row. Then mirror that quarter to the other three sides.</li>
+<li><strong>Check the total.</strong> If your placed count does not match the counter then one quarter drifted. Fix it before you build upward.</li>
+</ol>
+<h2>Thin Ring or Thick Ring or Filled Disc</h2>
+<p>All three styles use the same circle. They only differ in which blocks they keep. Here is a 21 block circle in each style.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Style</th>
+<th>Blocks for a 21 block circle</th>
+<th>What it keeps</th>
+<th>Best for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Thin ring</td>
+<td>56</td>
+<td>Blocks that touch the outside on one of their four sides</td>
+<td>Walls and fences and tower shells</td>
+</tr>
+<tr>
+<td>Thick ring</td>
+<td>80</td>
+<td>Blocks that touch the outside on a side or at a corner</td>
+<td>Walkable walls and glass panes and leak proof rims</td>
+</tr>
+<tr>
+<td>Filled disc</td>
+<td>349</td>
+<td>Every block inside the circle</td>
+<td>Floors and ponds and platforms and roofs</td>
+</tr>
+</tbody>
+</table></div>
+<p>A thin ring has diagonal steps where blocks meet only at their corners. Water cannot flow through a corner so a thin ring still holds water. A thick ring closes those corners so every block meets the next along a side. That reads as a bolder line from far away and you can walk all the way around it.</p>
+<figure class="blockart" data-scene="home-2"><div class="blockart-stage"><img src="images/home-2.webp" alt="Thin thick and filled Minecraft circles compared" width="1200" height="545" loading="lazy" decoding="async"></div><figcaption>Thin thick and filled Minecraft circles compared</figcaption></figure>
+
+<h2>Odd or Even Diameter</h2>
+<p>An odd diameter has a single center block. That is what most builds want. A tower with a ladder in the middle or a beacon or a fountain all need one true center. Odd sizes are also the only sizes that WorldEdit can make with its cylinder commands.</p>
+<p>An even diameter has no center block. Its center is the corner where the four middle blocks meet. Use an even size when you need a 2 × 2 middle. A double door or a 2 × 2 spruce trunk or a 2 × 2 staircase all fit an even circle.</p>
+<p>Both are equally round. They just belong to two different families of shapes. A 20 block circle and a 21 block circle use the same 56 blocks as a thin ring but they look different up close.</p>
+<h2>Worked Example: A 21 Block Circle Row by Row</h2>
+<p>This is the thin 21 block circle. The grid reads from north at the top to south at the bottom. A # is a block and a dot is empty.</p>
+<figure class="blockart blockart-grid" data-grid="·······#######·······|·····##·······##·····|····#···········#····|···#·············#···|··#···············#··|·#·················#·|·#·················#·|#···················#|#···················#|#···················#|#···················#|#···················#|#···················#|#···················#|·#·················#·|·#·················#·|··#···············#··|···#·············#···|····#···········#····|·····##·······##·····|·······#######·······" data-upright="0"><div class="blockart-stage"></div><figcaption>21 × 21 grid, 56 blocks, seen from above. <details><summary>Text version</summary><pre>·······#######·······
+·····##·······##·····
+····#···········#····
+···#·············#···
+··#···············#··
+·#·················#·
+·#·················#·
+#···················#
+#···················#
+#···················#
+#···················#
+#···················#
+#···················#
+#···················#
+·#·················#·
+·#·················#·
+··#···············#··
+···#·············#···
+····#···········#····
+·····##·······##·····
+·······#######·······</pre></details></figcaption></figure>
+
+<p>The same circle as a row list. Columns count from the west edge of the 21 × 21 square.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Row</th>
+<th>Blocks</th>
+<th>Columns counted from the west edge</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>7</td>
+<td>8 to 14</td>
+</tr>
+<tr>
+<td>2</td>
+<td>4</td>
+<td>6 to 7 and 15 to 16</td>
+</tr>
+<tr>
+<td>3</td>
+<td>2</td>
+<td>5 and 17</td>
+</tr>
+<tr>
+<td>4</td>
+<td>2</td>
+<td>4 and 18</td>
+</tr>
+<tr>
+<td>5</td>
+<td>2</td>
+<td>3 and 19</td>
+</tr>
+<tr>
+<td>6</td>
+<td>2</td>
+<td>2 and 20</td>
+</tr>
+<tr>
+<td>7</td>
+<td>2</td>
+<td>2 and 20</td>
+</tr>
+<tr>
+<td>8</td>
+<td>2</td>
+<td>1 and 21</td>
+</tr>
+<tr>
+<td>9</td>
+<td>2</td>
+<td>1 and 21</td>
+</tr>
+<tr>
+<td>10</td>
+<td>2</td>
+<td>1 and 21</td>
+</tr>
+<tr>
+<td>11</td>
+<td>2</td>
+<td>1 and 21</td>
+</tr>
+<tr>
+<td>12</td>
+<td>2</td>
+<td>1 and 21</td>
+</tr>
+<tr>
+<td>13</td>
+<td>2</td>
+<td>1 and 21</td>
+</tr>
+<tr>
+<td>14</td>
+<td>2</td>
+<td>1 and 21</td>
+</tr>
+<tr>
+<td>15</td>
+<td>2</td>
+<td>2 and 20</td>
+</tr>
+<tr>
+<td>16</td>
+<td>2</td>
+<td>2 and 20</td>
+</tr>
+<tr>
+<td>17</td>
+<td>2</td>
+<td>3 and 19</td>
+</tr>
+<tr>
+<td>18</td>
+<td>2</td>
+<td>4 and 18</td>
+</tr>
+<tr>
+<td>19</td>
+<td>2</td>
+<td>5 and 17</td>
+</tr>
+<tr>
+<td>20</td>
+<td>4</td>
+<td>6 to 7 and 15 to 16</td>
+</tr>
+<tr>
+<td>21</td>
+<td>7</td>
+<td>8 to 14</td>
+</tr>
+</tbody>
+</table></div>
+<p>To build it by hand:</p>
+<ol>
+<li>Place a marker block where the center goes. Count 10 blocks north and 10 south and 10 east and 10 west. Those four points are the flat sides of the circle.</li>
+<li>Start at the north point. Row 1 is a straight run of 7 blocks: the center column and 3 blocks either side.</li>
+<li>Step one block south and out. Row 2 has 2 blocks on each side. Row 3 has 1 block on each side.</li>
+<li>Keep going until the middle row. The quarter pattern from the top row to the middle row is 4 · 2 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 · 1 for the half of each row east of the center line.</li>
+<li>Mirror that quarter west and then mirror the whole top half south.</li>
+<li>Count the ring. You should have 56 blocks.</li>
+</ol>
+<figure class="blockart" data-scene="home-3"><div class="blockart-stage"><img src="images/home-3.webp" alt="Building a 21 block Minecraft circle one quarter at a time" width="1200" height="675" loading="lazy" decoding="async"></div><figcaption>Building a 21 block Minecraft circle one quarter at a time</figcaption></figure>
+
+<h2>Minecraft Circle Chart: Every Size From 5 to 64</h2>
+<p>Every row below was computed with the method described in "How the Math Works". The WorldEdit radius column shows the radius that gives the same width. Even sizes have no WorldEdit radius.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Diameter</th>
+<th>Thin ring</th>
+<th>Thick ring</th>
+<th>Filled disc</th>
+<th>Filled in stacks of 64</th>
+<th>WorldEdit radius</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5</td>
+<td>12</td>
+<td>16</td>
+<td>21</td>
+<td>21 blocks (under 1 stack)</td>
+<td>2</td>
+</tr>
+<tr>
+<td>6</td>
+<td>16</td>
+<td>20</td>
+<td>32</td>
+<td>32 blocks (under 1 stack)</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>7</td>
+<td>16</td>
+<td>24</td>
+<td>37</td>
+<td>37 blocks (under 1 stack)</td>
+<td>3</td>
+</tr>
+<tr>
+<td>8</td>
+<td>20</td>
+<td>28</td>
+<td>52</td>
+<td>52 blocks (under 1 stack)</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>9</td>
+<td>24</td>
+<td>32</td>
+<td>69</td>
+<td>1 stack and 5</td>
+<td>4</td>
+</tr>
+<tr>
+<td>10</td>
+<td>28</td>
+<td>36</td>
+<td>80</td>
+<td>1 stack and 16</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>11</td>
+<td>28</td>
+<td>40</td>
+<td>97</td>
+<td>1 stack and 33</td>
+<td>5</td>
+</tr>
+<tr>
+<td>12</td>
+<td>32</td>
+<td>44</td>
+<td>112</td>
+<td>1 stack and 48</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>13</td>
+<td>36</td>
+<td>48</td>
+<td>137</td>
+<td>2 stacks and 9</td>
+<td>6</td>
+</tr>
+<tr>
+<td>14</td>
+<td>36</td>
+<td>52</td>
+<td>156</td>
+<td>2 stacks and 28</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>15</td>
+<td>40</td>
+<td>56</td>
+<td>177</td>
+<td>2 stacks and 49</td>
+<td>7</td>
+</tr>
+<tr>
+<td>16</td>
+<td>44</td>
+<td>60</td>
+<td>208</td>
+<td>3 stacks and 16</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>17</td>
+<td>48</td>
+<td>64</td>
+<td>225</td>
+<td>3 stacks and 33</td>
+<td>8</td>
+</tr>
+<tr>
+<td>18</td>
+<td>48</td>
+<td>68</td>
+<td>256</td>
+<td>4 stacks</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>19</td>
+<td>52</td>
+<td>72</td>
+<td>293</td>
+<td>4 stacks and 37</td>
+<td>9</td>
+</tr>
+<tr>
+<td>20</td>
+<td>56</td>
+<td>76</td>
+<td>316</td>
+<td>4 stacks and 60</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>21</td>
+<td>56</td>
+<td>80</td>
+<td>349</td>
+<td>5 stacks and 29</td>
+<td>10</td>
+</tr>
+<tr>
+<td>22</td>
+<td>60</td>
+<td>84</td>
+<td>384</td>
+<td>6 stacks</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>23</td>
+<td>64</td>
+<td>88</td>
+<td>421</td>
+<td>6 stacks and 37</td>
+<td>11</td>
+</tr>
+<tr>
+<td>24</td>
+<td>64</td>
+<td>92</td>
+<td>448</td>
+<td>7 stacks</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>25</td>
+<td>68</td>
+<td>96</td>
+<td>489</td>
+<td>7 stacks and 41</td>
+<td>12</td>
+</tr>
+<tr>
+<td>26</td>
+<td>72</td>
+<td>100</td>
+<td>540</td>
+<td>8 stacks and 28</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>27</td>
+<td>76</td>
+<td>104</td>
+<td>577</td>
+<td>9 stacks and 1</td>
+<td>13</td>
+</tr>
+<tr>
+<td>28</td>
+<td>76</td>
+<td>108</td>
+<td>616</td>
+<td>9 stacks and 40</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>29</td>
+<td>80</td>
+<td>112</td>
+<td>665</td>
+<td>10 stacks and 25</td>
+<td>14</td>
+</tr>
+<tr>
+<td>30</td>
+<td>84</td>
+<td>116</td>
+<td>716</td>
+<td>11 stacks and 12</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>31</td>
+<td>84</td>
+<td>120</td>
+<td>749</td>
+<td>11 stacks and 45</td>
+<td>15</td>
+</tr>
+<tr>
+<td>32</td>
+<td>88</td>
+<td>124</td>
+<td>812</td>
+<td>12 stacks and 44</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>33</td>
+<td>92</td>
+<td>128</td>
+<td>861</td>
+<td>13 stacks and 29</td>
+<td>16</td>
+</tr>
+<tr>
+<td>34</td>
+<td>96</td>
+<td>132</td>
+<td>912</td>
+<td>14 stacks and 16</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>35</td>
+<td>96</td>
+<td>136</td>
+<td>973</td>
+<td>15 stacks and 13</td>
+<td>17</td>
+</tr>
+<tr>
+<td>36</td>
+<td>100</td>
+<td>140</td>
+<td>1020</td>
+<td>15 stacks and 60</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>37</td>
+<td>104</td>
+<td>144</td>
+<td>1085</td>
+<td>16 stacks and 61</td>
+<td>18</td>
+</tr>
+<tr>
+<td>38</td>
+<td>104</td>
+<td>148</td>
+<td>1124</td>
+<td>17 stacks and 36</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>39</td>
+<td>108</td>
+<td>152</td>
+<td>1201</td>
+<td>18 stacks and 49</td>
+<td>19</td>
+</tr>
+<tr>
+<td>40</td>
+<td>112</td>
+<td>156</td>
+<td>1264</td>
+<td>19 stacks and 48</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>41</td>
+<td>112</td>
+<td>160</td>
+<td>1313</td>
+<td>20 stacks and 33</td>
+<td>20</td>
+</tr>
+<tr>
+<td>42</td>
+<td>116</td>
+<td>164</td>
+<td>1396</td>
+<td>21 stacks and 52</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>43</td>
+<td>120</td>
+<td>168</td>
+<td>1457</td>
+<td>22 stacks and 49</td>
+<td>21</td>
+</tr>
+<tr>
+<td>44</td>
+<td>124</td>
+<td>172</td>
+<td>1528</td>
+<td>23 stacks and 56</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>45</td>
+<td>124</td>
+<td>176</td>
+<td>1597</td>
+<td>24 stacks and 61</td>
+<td>22</td>
+</tr>
+<tr>
+<td>46</td>
+<td>128</td>
+<td>180</td>
+<td>1664</td>
+<td>26 stacks</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>47</td>
+<td>132</td>
+<td>184</td>
+<td>1741</td>
+<td>27 stacks and 13</td>
+<td>23</td>
+</tr>
+<tr>
+<td>48</td>
+<td>132</td>
+<td>188</td>
+<td>1804</td>
+<td>28 stacks and 12</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>49</td>
+<td>136</td>
+<td>192</td>
+<td>1885</td>
+<td>29 stacks and 29</td>
+<td>24</td>
+</tr>
+<tr>
+<td>50</td>
+<td>140</td>
+<td>196</td>
+<td>1976</td>
+<td>30 stacks and 56</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>51</td>
+<td>144</td>
+<td>200</td>
+<td>2053</td>
+<td>32 stacks and 5</td>
+<td>25</td>
+</tr>
+<tr>
+<td>52</td>
+<td>144</td>
+<td>204</td>
+<td>2128</td>
+<td>33 stacks and 16</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>53</td>
+<td>148</td>
+<td>208</td>
+<td>2217</td>
+<td>34 stacks and 41</td>
+<td>26</td>
+</tr>
+<tr>
+<td>54</td>
+<td>152</td>
+<td>212</td>
+<td>2292</td>
+<td>35 stacks and 52</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>55</td>
+<td>152</td>
+<td>216</td>
+<td>2377</td>
+<td>37 stacks and 9</td>
+<td>27</td>
+</tr>
+<tr>
+<td>56</td>
+<td>156</td>
+<td>220</td>
+<td>2472</td>
+<td>38 stacks and 40</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>57</td>
+<td>160</td>
+<td>224</td>
+<td>2561</td>
+<td>40 stacks and 1</td>
+<td>28</td>
+</tr>
+<tr>
+<td>58</td>
+<td>164</td>
+<td>228</td>
+<td>2644</td>
+<td>41 stacks and 20</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>59</td>
+<td>164</td>
+<td>232</td>
+<td>2733</td>
+<td>42 stacks and 45</td>
+<td>29</td>
+</tr>
+<tr>
+<td>60</td>
+<td>168</td>
+<td>236</td>
+<td>2828</td>
+<td>44 stacks and 12</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>61</td>
+<td>172</td>
+<td>240</td>
+<td>2933</td>
+<td>45 stacks and 53</td>
+<td>30</td>
+</tr>
+<tr>
+<td>62</td>
+<td>172</td>
+<td>244</td>
+<td>3024</td>
+<td>47 stacks and 16</td>
+<td>none (even size)</td>
+</tr>
+<tr>
+<td>63</td>
+<td>176</td>
+<td>248</td>
+<td>3125</td>
+<td>48 stacks and 53</td>
+<td>31</td>
+</tr>
+<tr>
+<td>64</td>
+<td>180</td>
+<td>252</td>
+<td>3228</td>
+<td>50 stacks and 28</td>
+<td>none (even size)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Need sizes up to 100 or the quarter step pattern for every circle? See the full <a href="blog/minecraft-circle-chart.html">Minecraft circle chart</a> and the <a href="blog/minecraft-circle-sizes.html">circle sizes reference</a>.</p>
+<h2>Three Ways to Build the Circle in Game</h2>
+<h3>1. By Hand From the Chart</h3>
+<p>This works in survival and in every edition. Mark the center and the four points. Build one quarter from the row list. Mirror it. For a tall tower repeat the same ring on every layer. Ten layers of a thin 21 block ring is 560 blocks or 8 stacks and 48.</p>
+<h3>2. Vanilla Commands With /fill</h3>
+<p>You need permission to run commands. No mod is required. Stand on the north west corner of the 21 × 21 square and face south. Then run these 40 commands in chat or in command blocks. Each one fills a straight run of the ring relative to where you stand.</p>
+<pre><code>/fill ~7 ~ ~0 ~13 ~ ~0 stone
+/fill ~5 ~ ~1 ~6 ~ ~1 stone
+/fill ~14 ~ ~1 ~15 ~ ~1 stone
+/setblock ~4 ~ ~2 stone
+/setblock ~16 ~ ~2 stone
+/setblock ~3 ~ ~3 stone
+/setblock ~17 ~ ~3 stone
+/setblock ~2 ~ ~4 stone
+/setblock ~18 ~ ~4 stone
+/setblock ~1 ~ ~5 stone
+/setblock ~19 ~ ~5 stone
+/setblock ~1 ~ ~6 stone
+/setblock ~19 ~ ~6 stone
+/setblock ~0 ~ ~7 stone
+/setblock ~20 ~ ~7 stone
+/setblock ~0 ~ ~8 stone
+/setblock ~20 ~ ~8 stone
+/setblock ~0 ~ ~9 stone
+/setblock ~20 ~ ~9 stone
+/setblock ~0 ~ ~10 stone
+/setblock ~20 ~ ~10 stone
+/setblock ~0 ~ ~11 stone
+/setblock ~20 ~ ~11 stone
+/setblock ~0 ~ ~12 stone
+/setblock ~20 ~ ~12 stone
+/setblock ~0 ~ ~13 stone
+/setblock ~20 ~ ~13 stone
+/setblock ~1 ~ ~14 stone
+/setblock ~19 ~ ~14 stone
+/setblock ~1 ~ ~15 stone
+/setblock ~19 ~ ~15 stone
+/setblock ~2 ~ ~16 stone
+/setblock ~18 ~ ~16 stone
+/setblock ~3 ~ ~17 stone
+/setblock ~17 ~ ~17 stone
+/setblock ~4 ~ ~18 stone
+/setblock ~16 ~ ~18 stone
+/fill ~5 ~ ~19 ~6 ~ ~19 stone
+/fill ~14 ~ ~19 ~15 ~ ~19 stone
+/fill ~7 ~ ~20 ~13 ~ ~20 stone
+</code></pre>
+<p>Swap stone for any block ID. By default one /fill can change up to 32768 blocks so a ring this size is far below the limit. You can also save the lines without the leading slash in a function file inside a data pack and run them all at once.</p>
+<h3>3. WorldEdit Cylinder Commands</h3>
+<p>WorldEdit makes circles with cylinder commands. Stand on the center block and run:</p>
+<pre><code>//cyl stone 10
+//hcyl stone 10
+</code></pre>
+<p>The first makes a filled disc. The second makes a hollow ring. The number is a radius and WorldEdit always centers on a block. So the width is always odd:</p>
+<ul>
+<li>radius = (diameter minus 1) ÷ 2</li>
+<li>a radius of 10 gives a 21 block circle</li>
+<li>a radius of 12 gives a 25 block circle</li>
+</ul>
+<p>WorldEdit cannot make an even width such as 20 or 24 with these commands. For an even circle build it from the chart or use a schematic. Builders report that WorldEdit circles at odd sizes match the center inside method used here. Test one in a spare world before a big build because WorldEdit settings and versions can differ.</p>
+<h3>4. Litematica or a Schematic File</h3>
+<p>If the tool offers a download you can paste the circle instead of counting it. For Litematica on Java Edition you need Fabric with Litematica and MaLiLib. Put the .litematic file in your .minecraft/schematics folder. In game press M and choose Load Schematics. Place the hologram on your center and build over it. For WorldEdit put a .schem file in the WorldEdit schematics folder. Then run //schem load and the file name and //paste. Bedrock Edition cannot load these files so build from the chart instead.</p>
+<h2>Tips for Towers and Domes and Large Circles</h2>
+<ul>
+<li><strong>Mark the center first and never move it.</strong> Most lopsided circles come from a center that drifted by one block.</li>
+<li><strong>Use throwaway marker blocks.</strong> Lay dirt or wool along the two center lines. Swap in the real block once the ring closes.</li>
+<li><strong>Build one quarter then mirror.</strong> You only read a quarter of the list. Mistakes show up at once when the quarters do not match.</li>
+<li><strong>Large circles.</strong> Past about 40 blocks place a marker every 10 blocks along the flat sides. Torches work well. Then count from the nearest marker.</li>
+<li><strong>Towers.</strong> A tower is the same ring on every layer. Use a thick ring or a 2 block wall if you want a walkway on top.</li>
+<li><strong>Domes and spheres.</strong> Each layer of a dome is a smaller circle. Do not reuse one ring. A dome needs a different circle per layer.</li>
+<li><strong>Pick a size that looks round.</strong> Circles under about 7 blocks read as rounded squares. From 9 to 15 they start to look round. From 25 upward they look smooth from a distance.</li>
+<li><strong>Line up with chunks.</strong> A 16 block circle fits exactly inside one chunk. A 32 block circle spans exactly two.</li>
+</ul>
+<figure class="blockart" data-scene="home-4"><div class="blockart-stage"><img src="images/home-4.webp" alt="Round Minecraft tower built from a 15 block circle" width="1200" height="900" loading="lazy" decoding="async"></div><figcaption>Round Minecraft tower built from a 15 block circle</figcaption></figure>
+
+<h2>How the Math Works</h2>
+<p>The generator lays a grid over a perfect circle whose width equals your diameter. A block is part of the circle when the center of that block lies inside or on the circle. The test uses whole numbers only so the result is exactly symmetric across both center lines and both diagonals.</p>
+<ul>
+<li><strong>Filled disc:</strong> every block whose center is inside the circle.</li>
+<li><strong>Thin ring:</strong> filled blocks that have at least one of their four side neighbors outside.</li>
+<li><strong>Thick ring:</strong> filled blocks that have any of their eight neighbors outside. That includes corners.</li>
+<li><strong>Wider walls:</strong> the filled circle minus the inside of a smaller circle two blocks narrower for each extra block of wall.</li>
+</ul>
+<p>We checked our counts against other published charts. They agree. For example a thin 31 block circle is 84 blocks and a filled one is 749 on every chart that uses this method.</p>
+<h2>What This Generator Does</h2>
+<ul>
+<li>Any diameter with odd and even sizes both drawn correctly</li>
+<li>Thin ring and thick ring and filled disc</li>
+<li>Wall thickness for towers</li>
+<li>Row by row list with column numbers</li>
+<li>Block count with stacks of 64 and shulker boxes</li>
+<li>PNG download of the grid</li>
+<li>Commands and schematic files</li>
+<li>Ovals with separate width and height on the <a href="blog/minecraft-oval-generator.html">oval generator</a></li>
+</ul>
+<h2>Related Tools and Guides</h2>
+<ul>
+<li><a href="blog/minecraft-circle-chart.html">Minecraft circle chart</a> with the quarter step pattern for every size</li>
+<li><a href="blog/how-to-make-a-circle-in-minecraft.html">How to make a circle in Minecraft</a> step by step guide</li>
+<li><a href="blog/minecraft-circle-sizes.html">Minecraft circle sizes</a> from 3 to 100 blocks and beyond</li>
+<li><a href="blog/minecraft-circle-calculator.html">Minecraft circle calculator</a> for radius and diameter and block counts</li>
+<li><a href="blog/minecraft-oval-generator.html">Minecraft oval generator</a> for ellipses and racetracks</li>
+<li><a href="blog/minecraft-shape-generator.html">Minecraft shape generator</a> for half circles and hexagons and rings</li>
+<li><a href="blog/minecraft-arch-generator.html">Minecraft arch generator</a> for doorways and bridges</li>
+<li><a href="blog/pixel-circle-chart.html">Pixel circle chart</a> for pixel art and sprites</li>
+<li><a href="blog/circle-generator.html">Circle generator</a> for grid circles outside Minecraft</li>
+</ul>
+<h2>Frequently Asked Questions</h2>
+<h3>How do I make a perfect circle in Minecraft?</h3>
+<p>Blocks are square so every Minecraft circle is an approximation. The generator picks the best block pattern for your size. Use an odd diameter. Mark the center. Build one quarter from the row list and mirror it.</p>
+<h3>How many blocks do I need for a circle?</h3>
+<p>Look up your diameter in the chart above. A thin 21 block ring takes 56 blocks. A filled 21 block disc takes 349 blocks or 5 stacks and 29. As a rough guide a thin ring takes about 2.8 blocks per block of width.</p>
+<h3>Is there a circle command in Minecraft?</h3>
+<p>Vanilla Minecraft has no single circle command. You can run the /fill list shown above. WorldEdit adds //cyl for a filled circle and //hcyl for a hollow ring.</p>
+<h3>Why does WorldEdit not make even circles?</h3>
+<p>WorldEdit takes a radius and centers every cylinder on one block. That always gives an odd width. Use the chart or a schematic for even sizes.</p>
+<h3>Should I use an odd or even diameter?</h3>
+<p>Odd for a single center block such as a beacon or a center ladder. Even for a 2 × 2 middle such as a double door.</p>
+<h3>What is the difference between a thin and thick circle?</h3>
+<p>A thin ring keeps only blocks that touch the outside along a side so its diagonal steps meet at corners. A thick ring also keeps corner blocks so every block joins the next along a side.</p>
+<h3>Does it work in Java and Bedrock?</h3>
+<p>Yes. The grid is the same in every edition and version. Litematica files work only in Java Edition.</p>
+<h3>How big can a circle be?</h3>
+<p>The chart covers 5 to 64. The <a href="blog/minecraft-circle-sizes.html">sizes page</a> goes to 256. Past about 60 blocks a schematic or commands save a lot of counting.</p>
+<h3>Can I make an oval or a half circle?</h3>
+<p>Yes. Use the <a href="blog/minecraft-oval-generator.html">oval generator</a> for different width and height. Use the <a href="blog/minecraft-shape-generator.html">shape generator</a> for half and quarter circles.</p>
+<h3>Is this a pixel circle generator?</h3>
+<p>Yes. A Minecraft circle is a pixel circle where each pixel is a block. The <a href="blog/pixel-circle-chart.html">pixel circle chart</a> shows the same shapes for pixel art.</p>
+    </article>
+    <!-- ARTICLES:END -->
+  </main>
+
+  <footer class="site-footer">
+    <p>Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>
+  </footer>
+
+  <script src="js/shapes.js"></script>
+  <script src="js/export.js"></script>
+  <script src="js/generator.js"></script>
+  <script src="js/blockart.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="js/cursor.js"></script>
+</body>
+</html>
